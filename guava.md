@@ -1,10 +1,10 @@
 Brownbag ...
 
-#### Dive into Google Guava library
-##### Collections
-
-##### Primitives
-##### Functional...
+##### Dive into Google Guava library
+Spitter, Joiner, ...
+###### Collections
+###### Primitives
+###### Functional...
 
 #### Java common code
     Manipulating Text
