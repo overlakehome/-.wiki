@@ -11,3 +11,7 @@
 1.6 Given an image represented by an NxN matrix, write a method to rotate the image by 90 degrees; in-place, in O(1) space. [henry](http://ideone.com/N48c72)  
 1.7 Given an NxN matrix, write a program to set entire row and column to 0 if an element has a value of 0. [henry](http://ideone.com/HX28Ok)  
 1.8 Given two strings, write a program to determine if a string is a rotation of the other using isSubstring method. [henry](http://ideone.com/iIhGT4)  
+
+##### 2. Linked Lists
+
+2.1. Write code to remove duplicates from an unsorted linked list. What if you cannot use a temporary buffer? Implement an algorithm to find the k-th to last element of a singly linked list.
