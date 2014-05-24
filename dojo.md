@@ -18,4 +18,4 @@
 2.2 Implement an algorithm to find the k-th to last element of a singly linked list. [hylee](http://ideone.com/WAiYVn)  
 2.3 Given access only to a node, implement an algorithm to delete that node in the middle of a singly linked list. [hylee](http://ideone.com/YDjYUu)  
 2.4 Write a program to partition a linked list around a value of x, such that all nodes less than x come before all nodes greater than or equal to x. [hylee](http://ideone.com/F7PWKX)  
-2.5 There are two decimal numbers represented by a linked list, where each node contains a single digit. The digits are stored in reverse order, such that the 1's digit is at the head of the list. Write a function that adds the two numbers and returns the sum as a linked list. [hylee](http://ideone.com/qqndiw)  
+2.5 Given two decimal numbers in a linked list where each node contains a single digit, write a program that sums up two numbers. [hylee](http://ideone.com/qqndiw)  
