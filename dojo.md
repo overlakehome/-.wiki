@@ -14,5 +14,5 @@
 
 ##### 2. Linked Lists
 
-2.1 Write code to remove duplicates from an unsorted linked list. What if you cannot use a temporary buffer?  
+2.1 Write code to remove duplicates from an unsorted linked list. What if you cannot use a temporary buffer? [hylee](http://ideone.com/fMom0l)  
 2.2 Implement an algorithm to find the k-th to last element of a singly linked list.  
