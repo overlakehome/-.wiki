@@ -1,4 +1,4 @@
-[Questions from Cracking the Coding Interview](https://github.com/henry4j/-/blob/master/man/questions.md)
+[Questions from Cracking the Coding Interview](https://github.com/henry4j/-/blob/master/man/questions.md) - [My Code](http://ideone.com/myrecent)
 
 ##### 1. Arrays and Strings
 
