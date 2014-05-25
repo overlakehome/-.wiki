@@ -20,4 +20,5 @@
 2.4 Write a program to partition a linked list around a value of x, such that all nodes less than x come before all nodes greater than or equal to x. [hylee](http://ideone.com/F7PWKX)  
 2.5 Given two decimal numbers in a linked list where each node contains a single digit, write a program that sums up two numbers. [hylee](http://ideone.com/qqndiw)  
 2.6 Given a circular linked list, implement an algorithm which returns the node at the beginning of the loop. e.g., INPUT: a -> b -> c -> d -> e -> c, and OUTPUT: c. [hylee](http://ideone.com/j3nVwv)  
-2.7 Implement a method to check if a linked list is a palindrome.  
+2.7 Implement a method to check if a linked list is a palindrome. [hylee](http://ideone.com/RKU8u3)  
+
