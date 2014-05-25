@@ -25,7 +25,7 @@
 ##### 3. Stacks and Queues
 
 3.1 Implement three stacks using a single array.  
-3.2 Design a stack that has a min function that returns the minimum element in addition to push and pop. Push, pop, and min should all operate in O(1) time.  
+3.2 Design a stack that has a min function that returns the minimum element in addition to push and pop. Push, pop, and min should all operate in O(1) time. [hylee](http://ideone.com/VtFtJc)  
 3.3 Imagine a literal stack of plates. If the stack gets too high, it might topple. Therefore, in real life, we would likely start a new stack when the previous stack exceeds some threshold. Implement a data structure SetOfStacks that mimics this. SetOfStacks should be composed of several stacks and should create a new stack once the previous one exceeds capacity. SetOfStacks.push() and SetOfStacks.pop() should behave identically to a single stack (that is, pop() should return the same values as it would if there were just a single stack). Implement a function popAt(int index) which performs a pop operation on a specific sub-stack.  
 3.4. In the classic problem of the towers of Hanoi, you have 3 towers and N disks of different sizes which can slide onto any tower. The puzzle starts with disks sorted in ascending order of size from top to bottom. i.e., each disk sits on top of an even larger one. You have the following constraints:
 (1) only one disk can be moved a a time. (2) a disk is slid off the top of one tower onto the next tower. (3) a disk can only be placed on top of a larger disk. Write a program to move the disks from the first tower to the last using stacks.  
