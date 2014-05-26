@@ -35,7 +35,7 @@
 ##### 4. Trees and Graphs
 
 4.1 Implement a function to check if a binary tree is balanced. For the purposes of this question, a balanced tree is defined to be a tree such that the heights of two subtrees of any node never differ by more than one. [hylee](http://ideone.com/rK7jDy)  
-4.2 Given a directed graph, design an algorithm to find out whether there is a route between two nodes.  
+4.2 Given a directed graph, design an algorithm to find out whether there is a route between two nodes. []()  
 4.3 Given a sorted (increasing order) array, implement an algorithm to create a binary search tree with minimal height.  
 4.4 Given a binary tree, design an algorithm which creates a linked list of all the nodes at each depth, e.g., if you have a tree with depth D, you will have D linked lists.  
 4.5 Implement a function to check if a binary tree is a binary search tree. [hylee](http://ideone.com/rK7jDy)  
