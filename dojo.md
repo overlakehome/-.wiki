@@ -34,11 +34,11 @@
 
 ##### 4. Trees and Graphs
 
-4.1 Implement a function to check if a binary tree is balanced. For the purposes of this question, a balanced tree is defined to be a tree such that the heights of two subtrees of any node never differ by more than one. [hylee](http://ideone.com/rK7jDy)  
-4.2 Given a directed graph, design an algorithm to find out whether there is a route between two nodes. []()  
+4.1 Implement a function to check if a binary tree is balanced. For the purposes of this question, a balanced tree is defined to be a tree such that the heights of two subtrees of any node never differ by more than one. [hylee](http://ideone.com/4u6KQG)  
+4.2 Given a directed graph, design an algorithm to find out whether there is a route between two nodes. [hylee](http://ideone.com/ZCnEYV)  
 4.3 Given a sorted (increasing order) array, implement an algorithm to create a binary search tree with minimal height.  
 4.4 Given a binary tree, design an algorithm which creates a linked list of all the nodes at each depth, e.g., if you have a tree with depth D, you will have D linked lists.  
-4.5 Implement a function to check if a binary tree is a binary search tree. [hylee](http://ideone.com/rK7jDy)  
+4.5 Implement a function to check if a binary tree is a binary search tree. [hylee](http://ideone.com/4u6KQG)  
 4.6 Design an algorithm to find the next node (i.e., in-order successor) of a given node in a binary search tree. You may assume that each node has a link to its parents.  
 4.7 Design an algorithm to find the first common ancestor of the nodes in a binary tree. Avoid storing additional nodes in a data structure. Note: this is not necessarily a binary search tree.  
 4.8 You have two very large binary trees: T1 with millions of nodes, and T2 with hundreds of nodes. Design an algorithm to decide if T2 is a subtree of T1. A tree T2 is a subtree of T1 if there exists a node in T1 such that the subtree of n is identical to T2. i.e., if you cut off the tree at node n, the two trees would be identical.  
