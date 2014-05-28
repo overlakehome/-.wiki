@@ -46,5 +46,5 @@
 
 ##### 6. Brain Teasers
 
-6.1 You have 20 bottles of pills. 19 bottles have 1-gram pills, but one has pills of 1.1 grams. Given a scale that provides an exact measurement, how would you find the heavy bottle? You can only use the scale once.
+6.1 You have 20 bottles of pills. 19 bottles have 1-gram pills, but one has pills of 1.1 grams. Given a scale that provides an exact measurement, how would you find the heavy bottle? You can only use the scale once.  
 6.2 
