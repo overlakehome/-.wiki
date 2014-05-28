@@ -74,10 +74,10 @@ class BNode
   end
 
   def self.order(v, process, enter_iff = nil, exit = nil)
-    if v && (enter_iff.nil? || enter_iff.call(v))
-      order(v.left, process, enter_iff, exit)
+    if enter_iff.nil? || enter_iff.call(v)
+      order(v.left, process, enter_iff, exit) if v.left
       process and process.call(v)
-      order(v.right, process, enter_iff, exit)
+      order(v.right, process, enter_iff, exit) if v.right
       exit and exit.call(v)
     end
   end
