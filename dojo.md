@@ -52,3 +52,13 @@
 6.4 All blue-eyed people on an island must leave the island ASAP. There will be a flight out at every 8:00 pm. Each person can see everyone else's eye color, but they do not know his or her own. Additionally, they do not know how many people have blue eyes, although they do know that at least one person does. How many days will it take the blue-eyed people to leave?  
 6.5 There is a building of 100 floors. If an egg drops from the n-th floor or above, it will break. You're given two eggs. Find N, while minimizing the number of drops for the worse case.  
 6.6 There are 100 closed lockers in a hallway. A man begins by opening all 100 lockers. Next, he closes every second locker. Then, on his third pass, he toggles every third locker. This process continues for 100 passes, such that on each pass i, the man toggles every i-th locker. How many lockers will be open?  
+
+##### 7. Math and Probability
+
+7.1 You have a basketball hoop and someone says that you can ply one of two games. Game 1: You get one shot to make the hoop. Game 2: You get three shoots and you have to make two of three shots. If p is the probability of making a particular shot, for which values of p should you pick one game or the other?  
+7.2 There are three ants on different vertices of a triangle. What is the probability of collision (between any two or all of them) if they start walking on the sides of the triangle? Assume that each ant randomly picks a direction, which either direction being equally like to be chosen, and that they walk at the same speed. Similarly, find the probability of collision with n ants on an n-vertex polygon.  
+7.3 Given two lines on a Cartesian plane, determine whether the two lines would intersect.  
+7.4 Write methods to implement the multiply, subtract, and divide operations for integer. Use only the add operator.  
+7.5 Given two squares on a 2D plane, find a line that would cut these two squares in half. Assume that the top and bottom sides of the square run parallel to the x-axis.  
+7.6 Given a 2D graph with points on it, find a line, which passes the most number of points.  
+7.7 Deign an algorithm to find the k-th number such that the only prime factors are 3, 5, and 7.  
