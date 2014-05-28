@@ -62,3 +62,57 @@
 7.5 Given two squares on a 2D plane, find a line that would cut these two squares in half. Assume that the top and bottom sides of the square run parallel to the x-axis.  
 7.6 Given a 2D graph with points on it, find a line, which passes the most number of points.  
 7.7 Deign an algorithm to find the k-th number such that the only prime factors are 3, 5, and 7.  
+
+***
+
+```ruby
+class BNode
+  attr_accessor :value, :left, :right, :parent
+
+  def initialize(value = nil, left = nil, right = nil, parent = nil)
+    @value, @left, @right, @parent = value, left, right, parent
+  end
+
+  def self.order(v, process, enter_iff = nil, exit = nil)
+    if v && (enter_iff.nil? || enter_iff.call(v))
+      order(v.left, process, enter_iff, exit)
+      process and process.call(v)
+      order(v.right, process, enter_iff, exit)
+      exit and exit.call(v)
+    end
+  end
+end
+
+class Graph
+  def self.DFS(v, edges, enter_v_iff = nil, exit_v = nil, cross_e = nil)
+    if enter_v_iff.nil? || enter_v_iff.call(v)
+      (edges[v] or []).each do |e|
+        cross_e and cross_e.call(e, v)
+        DFS(e.y, edges, enter_v_iff, exit_v, cross_e)
+      end
+      exit_v and exit_v.call(v) 
+    end
+  end
+end
+
+class Edge
+  attr_accessor :y, :weight
+
+  def initialize(y, weight = 1)
+    @y, @weight = y, weight
+  end
+end
+
+order = lambda do |v, process|
+  stack = []
+  while v || !stack.empty?
+    if v
+      stack.push(v)
+      v = v.left
+    else
+      process.call(v = stack.pop)
+      v = v.right
+    end
+  end
+end
+```
