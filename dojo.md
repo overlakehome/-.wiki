@@ -55,7 +55,7 @@
 
 ##### 7. Math and Probability
 
-7.1 You have a basketball hoop and someone says that you can ply one of two games. Game 1: You get one shot to make the hoop. Game 2: You get three shoots and you have to make two of three shots. If p is the probability of making a particular shot, for which values of p should you pick one game or the other? `p > ` 3*p<sup>2</sub>(1-p).  
+7.1 You have a basketball hoop and someone says that you can ply one of two games. Game 1: You get one shot to make the hoop. Game 2: You get three shoots and you have to make two of three shots. If p is the probability of making a particular shot, for which values of p should you pick one game or the other? `p > ` 3*p<sup>2</sup>(1-p).  
 7.2 There are three ants on different vertices of a triangle. What is the probability of collision (between any two or all of them) if they start walking on the sides of the triangle? Assume that each ant randomly picks a direction, which either direction being equally like to be chosen, and that they walk at the same speed. Similarly, find the probability of collision with n ants on an n-vertex polygon.  
 7.3 Given two lines on a Cartesian plane, determine whether the two lines would intersect.  
 7.4 Write methods to implement the multiply, subtract, and divide operations for integer. Use only the add operator.  
