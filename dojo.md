@@ -64,6 +64,12 @@
 7.6 Given a 2D graph with points on it, find a line, which passes the most number of points.  
 7.7 Deign an algorithm to find the k-th number such that the only prime factors are 3, 5, and 7.  
 
+##### 18. Hard Problems
+
+18.4 Write a method to count the number of 2s that appear in all the numbers between 0 and n (inclusive). e.g.  
+INPUT: 25, OUTPUT: 9 (2, 12, 20, 21, 22, 23, 24, and 25. Note that 22 counts for two 2s)
+
+
 ***
 
 ```ruby
