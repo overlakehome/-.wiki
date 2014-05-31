@@ -1,5 +1,6 @@
-[Questions from Cracking the Coding Interview](https://github.com/henry4j/-/blob/master/man/questions.md) - [My Code](http://ideone.com/myrecent)
+#### [Questions from Cracking the Coding Interview](https://github.com/henry4j/-/blob/master/man/questions.md) - [My Code](http://ideone.com/myrecent)
 * [Traverse Bi-tree in Java](http://ideone.com/bn49V7), and [Traverse Bi-tree in Ruby](http://ideone.com/AyUIVP)
+* 문법: https://github.com/overlakehome/-/wiki/1ruby
 
 ##### 1. Arrays and Strings
 
