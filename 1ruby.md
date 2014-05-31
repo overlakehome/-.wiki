@@ -36,4 +36,15 @@ a[0], a[-1] = a[-1], a[0]
 q = []
 q.push(0).pop == 0 # stack
 q.push(1).shift == 1 # queue
+
+def square2(i)
+  i * i
+end
+
+square = lambda do |i|
+  i * i
+end
+
+square2(5) == 25
+square.call(5) == 25
 ```
