@@ -12,7 +12,9 @@ s, i = s+i, i+1 while i < 100
 while i < 100
   s += i; i += 1
 end
-for e in 0..9; s += e end
+for e in 0..9
+  s += e
+end
 
 a = [1, 2, 3, 1, 2, 1, 4, 4, 4]
 h = a.each_with_object({}) { |e, h| h[e] = (h[e] || 0) + 1 }
