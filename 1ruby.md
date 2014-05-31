@@ -1,3 +1,5 @@
+* http://www.skorks.com/2009/09/a-wealth-of-ruby-loops-and-iterators/
+
 ```ruby
 a = [1, 2, 3, 2, 3, 3]
 s = 0
