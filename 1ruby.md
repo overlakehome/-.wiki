@@ -7,8 +7,11 @@ a.size.times { |i| s += a[i] }
 (0...a.size).each { |i| s += a[i] }
 
 (0..99).each { |e| s += e }
-s, i = 0, 0; s, i = s+i, i+1 while i < 100
-while i < 100; s += i; i += 1 end
+s, i = 0, 0
+s, i = s+i, i+1 while i < 100
+while i < 100
+  s += i; i += 1
+end
 for e in 0..9; s += e end
 
 a = [1, 2, 3, 1, 2, 1, 4, 4, 4]
