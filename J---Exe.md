@@ -1,1 +1,1 @@
-[link](http://ideone.com/vflHAW) 
+[factorial](http://ideone.com/vflHAW) 
