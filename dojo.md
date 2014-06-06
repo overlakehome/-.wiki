@@ -75,7 +75,7 @@
 
 18.1 Write a method that adds two numbers. You should not use the addition (+) arithmetic operator.  
 18.2 Write a method to shuffle a deck of cards. Each of the 52! permutations of the deck has to be equally probable.  
-18.3 Write a method to randomly sample a set of m integers from an array of size n. Each element must have equal probability of being chosen.  
+18.3 Write a method to randomly sample m integers out of n integers. Each element must have equal probability of being chosen.  
 18.4 Write a function to count the number of 2s that appear in all the numbers between 0 and n (inclusive), e.g., input: 25, output: 9 (2, 12, 20, 21, 22, 23, 24, and 25); note that 22 counts for two 2s.  
 18.5 Given a large text file containing words, find the shortest distance between two or k words in terms of the number of words. What is the time and space complexity?  
 18.6 Write a program to find the smallest one million numbers in one billion numbers. Assume that the computer memory can hold all one billion numbers.  
