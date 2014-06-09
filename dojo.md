@@ -85,6 +85,25 @@
 9.10 Given n boxes that cannot be rotated, but can only be stacked up, write a method to find the tallest possible stack, where the height of a stack is the sum of height of each box.  
 9.11 Given a boolean equation, write a program to count the number of ways to parenthesize the expression such that equation is true, e.g., INPUT: Expression: 1^0|0|1, Desired Result: false(0), OUTPUT: 2 ways: 1^((0|0)|1) and 1^(0|(0|1)).  
 
+##### 11. Sorting and Searching
+
+11.1 Given two sorted arrays, A and B, where A has a large enough buffer at the end to hold B, write a method to merge B into A.  
+11.2 Write a method to sort an array of string such that all anagrams are next to each other.  
+
+```java
+Function<String, String> anagram = s -> s.chars().sorted().collect(StringBuilder::new, StringBuilder::appendCodePoint, null).toString();
+Comparator<String> compareByLength = (Comparator<String>)((a, b) -> a.length() - b.length());
+Comparator<String> compareByAnagram = compareByLength.thenComparing((a, b) -> anagram.apply(a).compareTo(anagram.apply(b)))
+anagrams = anagrams.stream().sorted().collect(Collectors.toList());
+```
+
+11.3 Given an array of sorted integers that has been rotated a number of times, write code to find an element in the array.
+11.4 Given a 20 GB file with a string per line, how would you sort the file.  
+11.5 Given an array of sort strings, which is interspersed with empty strings, write a method to find the location of a given string, e.g., find "ball" in ["at", "", "ball", "", "", "car", "", "dad", "", ""}.  
+11.6 Given an NxM matrix in which each row and each column is sorted in ascending order, write a method to find an element.  
+11.7 Write a program to design a circus of the largest tower of people standing atop one another's shoulders. For practical and aesthetic reasons, each person must be both shorter and lighter than the person below him or her.  
+11.8 Design and implement a data structure and an algorithm that can track a stream of numbers, and tell the rank of a value x (the number of values less than or equal to x).  
+
 ##### 18. Hard Problems
 
 18.1 Write a method that adds two numbers. You should not use the addition (+) arithmetic operator.  
