@@ -71,6 +71,20 @@
 7.6 Given a 2D graph with points on it, find a line, which passes the most number of points.  
 7.7 Deign an algorithm to find the k-th number such that the only prime factors are 3, 5, and 7.  
 
+##### 9. Recursion and DP
+
+# 9.1 Given a staircase with n steps, write a program to count the number of possible ways to climb it, when one can hop either 1, 2, or 3 steps at a time.
+# 9.2 Given NxM grid, Write a program to route a robot from (0, 0) to (N, M). How many possible ways are there, when the robot can move in two directions: right, and down. What if there are some spots of off-limits?
+# 9.3 Given an array of sorted integers, write a method to find a magic index where A[i] = i. What if integers are not distinct?
+# 9.4 Write a method to generate all subsets of a set.
+# 9.4 Write a method to generate all permutations of a string.
+# 9.5 Write a program to generate all possible, valid combinations of n-pairs of parenthesis, e.g., INPUT: 3, OUTPUT: ((())), (()()), (())(), ()(()), ()()().
+# 9.6 Write a flood-fill method to fill in a new color until the color changes from the original color; given a point and a new color.
+# 9.7 Given infinite # of coins (25, 10, 5, and 1 cents), write a method to count the number of ways to represent n cents.
+# 9.8 Given an NxN chessboard, write a program to place eight queens so that none of them share the same row, column, or diagonal.
+# 9.9 Given n boxes that cannot be rotated, but can only be stacked up, write a method to find the tallest possible stack, where the height of a stack is the sum of height of each box.
+# 9.10 Given a boolean equation, write a program to count the number of ways to parenthesize the expression such that equation is true, e.g., INPUT: Expression: 1^0|0|1, Desired Result: false(0), OUTPUT: 2 ways: 1^((0|0)|1) and 1^(0|(0|1)).
+
 ##### 18. Hard Problems
 
 18.1 Write a method that adds two numbers. You should not use the addition (+) arithmetic operator.  
