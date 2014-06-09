@@ -74,7 +74,7 @@
 ##### 9. Recursion and DP
 
 9.1 Given a staircase with n steps, write a program to count the number of possible ways to climb it, when one can hop either 1, 2, or 3 steps at a time.  
-9.2 Given NxM grid, Write a program to route a robot from (0, 0) to (N, M). How many possible ways are there, when the robot can move in two directions: right, and down. What if there are some spots of off-limits?  
+9.2 Given NxM grid, write a program to route a robot from (0, 0) to (N, M). How many possible ways are there, when the robot can move in two directions: right, and down. What if there are some spots of off-limits?  
 9.3 Given an array of sorted integers, write a method to find a magic index where A[i] = i. What if integers are not distinct?  
 9.4 Write a method to generate all subsets of a set.  
 9.5 Write a method to generate all permutations of a string.  
