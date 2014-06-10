@@ -97,7 +97,7 @@ Comparator<String> compareByAnagram = compareByLength.thenComparing((a, b) -> an
 anagrams = anagrams.stream().sorted().collect(Collectors.toList());
 ```
 
-11.3 Given an array of sorted integers that has been rotated a number of times, write code to find an element in the array.
+11.3 Given an array of sorted integers that has been rotated a number of times, write code to find an element in the array.  
 11.4 Given a 20 GB file with a string per line, how would you sort the file.  
 11.5 Given an array of sort strings, which is interspersed with empty strings, write a method to find the location of a given string, e.g., find 'ball' in ['at', '', 'ball', '', '', 'car', '', 'dad', '', ''}.  
 11.6 Given an NxM matrix in which each row and each column is sorted in ascending order, write a method to find an element.  
