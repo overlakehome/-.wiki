@@ -85,6 +85,11 @@
 9.10 Given n boxes that cannot be rotated, but can only be stacked up, write a method to find the tallest possible stack, where the height of a stack is the sum of height of each box.  
 9.11 Given a boolean equation, write a program to count the number of ways to parenthesize the expression such that equation is true, e.g., INPUT: Expression: 1^0|0|1, Desired Result: false(0), OUTPUT: 2 ways: 1^((0|0)|1) and 1^(0|(0|1)).  
 
+##### 10. Scalability/System Design
+
+10.1 Web service store and fetch 
+* design, implement, deployment, monitoring, and ...
+
 ##### 11. Sorting and Searching
 
 11.1 Given two sorted arrays, A and B, where A has a large enough buffer at the end to hold B, write a method to merge B into A.  
