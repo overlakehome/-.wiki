@@ -89,9 +89,13 @@
 
 10.1 Web service store and fetch  
 * design, implement, deployment, monitoring, and ...  
-10.3 Given a file of 4B non-negative integers, find a missing number using 1GB? What if given no more than distinct 1B integers, and 10MB?
-* (2**32 - 1) / 255 = 16M x 8b counters = 16MB for counters + 255 bits
-* (2**32 - 1) / 65535 = 65K x 16b counters = 131KB for counters + 65_535 bits
+
+10.3 Given a file of 4B non-negative integers, find missing numbers using 1GB RAM? What if given 10MB RAM over 1B unique integers?  
+* byte counters (**16M + 32B**) vs. word counters (**131_076B + 8KB**)
+  * counters: `16_843_010B` each counting up to    `255`.
+  *               `65_538W` each counting up to `65_535`.
+  * bit sets: 255 bits (32B) vs. 65_535 bits (8KB).
+
 
 ##### 11. Sorting and Searching
 
