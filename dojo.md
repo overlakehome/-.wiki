@@ -87,8 +87,11 @@
 
 ##### 10. Scalability/System Design
 
-10.1 Web service store and fetch 
-* design, implement, deployment, monitoring, and ...
+10.1 Web service store and fetch  
+* design, implement, deployment, monitoring, and ...  
+10.3 Given a file of 4B non-negative integers, find a missing number using 1GB? What if given no more than distinct 1B integers, and 10MB?
+* (2**32 - 1) / 255 = 16M x 8b counters = 16MB for counters + 255 bits
+* (2**32 - 1) / 65535 = 65K x 16b counters = 131KB for counters + 65_535 bits
 
 ##### 11. Sorting and Searching
 
