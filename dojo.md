@@ -117,6 +117,21 @@ anagrams = anagrams.stream().sorted().collect(Collectors.toList());
 11.7 Write a program to design a circus of the largest tower of people standing atop one another's shoulders. For practical and aesthetic reasons, each person must be both shorter and lighter than the person below him or her.  
 11.8 Design and implement a data structure and an algorithm that can track a stream of numbers, and tell the rank of a value x (the number of values less than or equal to x).  
 
+##### 12. Testing
+
+12.1 Find a mistake in the following program: 
+```c 
+unsigned int i;
+for (i = 100; i >= 0: --i)  
+    printf("%d\n", i);
+```
+
+12.2 You are given the source to an app which crashes when it is run. After running it 10 times in a debugger, you find it never crashes in the same place. The app is single threaded, and uses only the C standard library. What programming errors could be causing this crash? How would you test each one?
+12.3 We have the following method used in a chess game: boolean canMoveTo(int x, int y). This method is part of the Piece class and returns whether or not the piece can move to position (x, y). Explain how you would test this method.
+12.4 How would you load test a webpage without using any test tools?
+12.5 How would you test a pen?
+12.6 How would you test an ATM in a distributed banking system?
+
 ##### 18. Hard Problems
 
 18.1 Write a method that adds two numbers. You should not use the addition (+) arithmetic operator.  
