@@ -88,7 +88,8 @@
 ##### 10. Scalability/System Design
 
 10.1 Web service store and fetch  
-* design, implement, deployment, monitoring, and ...  
+* design, implement, deployment, monitoring, and ...
+ 
 10.2 How would you design the data structures for a large social network like Facebook or LinkedIn? How would you design an algorithm to show connections, or paths, e.g., Me -> Bob -> Susan -> Jason.  
 10.3 Given a file of 4B non-negative integers, find missing numbers using 1GB RAM? What if given 10MB RAM over 1B unique integers? byte counters (**16M + 32B**) vs. word counters (**131_076B + 8KB**)
 * counters: `16_843_010B` (x up to 255) vs. `65_538W` (x up to 65_535).
