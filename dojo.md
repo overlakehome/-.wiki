@@ -149,8 +149,8 @@ for (i = 100; i >= 0: --i)
 
 What's the difference between a thread and a process?
 How would you measure the time spent in a context switch?
-In the famous dining philosophers problem, a bunch of philosophers are sitting around a circular table with one chopstick between each of them. A philosopher needs both chopsticks to eat and always picks up the left chopstick before the right one. A deadlock could potentially occur if all the philosophers reached for the left chopstick at the same time. Using threads and locks, implement a simulation of the dining philosophers problem that prevents deadlocks.
 
+16.3 Implement a dining philosopher method that avoids deadlocks over the chopsticks at a round table.  
 16.4 Design a class which provides a lock only if there are no possible deadlocks.  
 16.5 Given an instance of class Foo, three different threads can execute first, second, and third methods in order.
 ```java
