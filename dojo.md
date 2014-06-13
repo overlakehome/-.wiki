@@ -155,7 +155,7 @@ for (i = 100; i >= 0: --i)
 The computer has four slots, and each slot will contain a ball that is red (R), yellow (Y), green (G), or blue (B). For example, the computer might have RGGB (Slot #1 is red, Slot #2 and #3 are green, Slot #4 is blue).
 When you guess the correct color for the correct slot, you get a "hit". If you guess a color that exists but in the wrong slot, you get a "pseudo-hit". Note that a slot that is a hit can never count as a pseudo-hit. e.g.
 If the actual solution is RGBY and you guess GGRR, you have one hit and one pseudo-hit. Write a method that given a guess and a solution, return the number of hits and pseudo-hits.  
-Given an array of integers, write a method to find indices m and n such that if you sorted elements m through n, the entire array would be sorted. Minimize n - m (that is, find the smallest such sequence). e.g.  
+17.6 Given an array of integers, write a method to find indices m and n such that if you sorted elements m through n, the entire array would be sorted. Minimize n - m (that is, find the smallest such sequence). e.g.  
 INPUT: 1, 2, 4, 7, 10, 11, 7, 12, 6, 7, 16, 18, 19  
 OUTPUT: 3, 9  
 17.7 Given any integer, print an English phrase that describes the integer (e.g. "One Thousand. Two Hundred Thirty Four").  
