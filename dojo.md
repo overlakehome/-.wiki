@@ -171,64 +171,10 @@ OUTPUT: 3, 9
 18.4 Write a function to count the number of 2s that appear in all the numbers between 0 and n (inclusive), e.g., input: 25, output: 9 (2, 12, 20, 21, 22, 23, 24, and 25); note that 22 counts for two 2s.  
 18.5 Given a large text file containing words, find the shortest distance between two or k words in terms of the number of words. What is the time and space complexity?  
 18.6 Write a program to find the smallest one million numbers in one billion numbers. Assume that the computer memory can hold all one billion numbers.  
-18.7 Given a list of words, write a program that returns the longest word made of other words., e.g., return "doityourself" given a list, "doityourself", "do", "it", "yourself", "motherinlaw", "mother", "in", "law".  
+18.7 Given a list of words, write a program that returns the longest word made of other words, e.g., return "doityourself" given a list, "doityourself", "do", "it", "yourself", "motherinlaw", "mother", "in", "law".  
 18.8 Given a string s and an array of smaller strings Q, write a program to search s for each small string in Q.  
 18.9 Write a program that can quickly answer a median value, while random numbers are being generated and offered (a median bag).  
 18.10 Given two words of equal length that are in a dictionary, write a method to transform one word into another word by changing only one letter at a time. The new word you get in each step must be in the dictionary.  
 18.11 Given a square matrix of black and white cells, write a program to find the maximum sub-square such that all four borders are filled with black pixels.  
 18.12 Given a square matrix of positive and negatives integers, write a program to find the sub-matrix with the largest possible sum.  
 18.13 Given millions of words, write a program to create the largest possible rectangle of letters such that every row forms a word (reading left to right) and every column forms a word (reading top to bottom).  
-
-***
-
-```ruby
-class BNode
-  attr_accessor :value, :left, :right, :parent
-
-  def initialize(value = nil, left = nil, right = nil, parent = nil)
-    @value, @left, @right, @parent = value, left, right, parent
-  end
-
-  def self.order(v, process, enter_iff = nil, exit = nil)
-    if enter_iff.nil? || enter_iff.call(v)
-      order(v.left, process, enter_iff, exit) if v.left
-      process and process.call(v)
-      order(v.right, process, enter_iff, exit) if v.right
-      exit and exit.call(v)
-    end
-  end
-end
-
-class Graph
-  def self.DFS(v, edges, enter_v_iff = nil, exit_v = nil, cross_e = nil)
-    if enter_v_iff.nil? || enter_v_iff.call(v)
-      (edges[v] or []).each do |e|
-        cross_e and cross_e.call(e, v)
-        DFS(e.y, edges, enter_v_iff, exit_v, cross_e)
-      end
-      exit_v and exit_v.call(v) 
-    end
-  end
-end
-
-class Edge
-  attr_accessor :y, :weight
-
-  def initialize(y, weight = 1)
-    @y, @weight = y, weight
-  end
-end
-
-order = lambda do |v, process|
-  stack = []
-  while v || !stack.empty?
-    if v
-      stack.push(v)
-      v = v.left
-    else
-      process.call(v = stack.pop)
-      v = v.right
-    end
-  end
-end
-```
