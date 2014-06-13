@@ -164,6 +164,8 @@ OUTPUT: 3, 9
 17.11 Given a method rand5() that generates a random number between 1 and 5 (inclusive), write a method that generates a random number between 1 and 7 (inclusive).  
 17.12 Write a program to find all pairs of integers within an array which sum to a certain value.  
 17.13 Write a method to convert a binary tree to a doubly linked list. Keep the values in order while converting in-place.  
+17.14 Oh, no! You have accidently removed all spaces, punctuation, and capitalization a document. A sentence like "I reset the computer. It still didn't boot!" would become "iresetthecomputeritstillldidntboot". You figure that you can add back in the punctuation and capitalization later, once you get the individual words properly separated. Most of the words will be in a dictionary, but some strings, like proper names, will not.  
+Given a dictionary (a list of words) design an algorithm to find the optimal way of un-concatenating a sequence of words. In this case, "optimal" is defined to be the parsing which minimizes the number of unrecognized sequences of characters, e.g., the string "jesslookedjustliketimherbrother" would be optimally parsed as "JESS looked just like TIM her brother". This parsing has seven unrecognized characters, which we have capitalized for clarity.  
 
 ##### 18. Hard Problems
 
