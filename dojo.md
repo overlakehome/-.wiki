@@ -85,9 +85,9 @@
 9.10 Given n boxes that cannot be rotated, but can only be stacked up, write a method to find the tallest possible stack, where the height of a stack is the sum of height of each box.  
 9.11 Given a boolean equation, write a program to count the number of ways to parenthesize the expression such that equation is true, e.g., INPUT: Expression: 1^0|0|1, Desired Result: false(0), OUTPUT: 2 ways: 1^((0|0)|1) and 1^(0|(0|1)).  
 
-##### 10. Scalability/System Design
+##### 10. Scalability and System Design
 
-10.1 Build some sort of service that will be called by up to 1000 client app to get stock price histories (open, close, high, low); develop, deploy, monitor, and troubleshoot.  
+10.1 Build a web service that will be called by up to 1000 client apps to get stock price histories (open, close, high, low). How would you develop, deploy, monitor, and troubleshoot it?  
 10.2 How would you design the data structures for a large social network like Facebook or LinkedIn? How would you design an algorithm to show connections, or paths, e.g., Me -> Bob -> Susan -> Jason.  
 10.3 Given a file of 4B non-negative integers, find missing numbers using 1GB RAM? What if given 10MB RAM over 1B unique integers? byte counters (**16M + 32B**) vs. word counters (**131_076B + 8KB**)
 * counters: `16_843_010B` (x up to 255) vs. `65_538W` (x up to 65_535).
