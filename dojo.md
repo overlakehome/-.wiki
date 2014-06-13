@@ -73,17 +73,16 @@
 
 ##### 8. Object-Oriented Design
 
-8.1 Design a data structure for a generic deck of cards. 
-How would you subclass the data structure to implement blackjack.
-8.2 Imagine a call center with three levels of employees: respondent, manager, and director. An incoming call must be first assigned to a respondent who is free. If the respondent can't handle the call, he or she must escalate the call to a manager. If the manager is not free or not able to handle it, then the call should be escalated to a director. Design the data structures for this problem, and implement a method dispatchCall() which assigns a call to the first available employee.
-8.3 Design a musical jukebox using OO principles.
-8.4 Design a parking lot using OO principles.
-8.5 Design the data structures for an online book reader system.
-8.6 Imagine a jigsaw puzzle. Design the data structures and explain an algorithm to solve the puzzle. You can assume that you have a fitsWith method which when passed two puzzle pieces return true if the two pieces belong together.
-8.7 Design a chat server. In particular, provide details about the various backend components, classes, and methods. What would be the hardest problems to solve?
-8.8 Othello is played as follows. Each Othello piece is white on one side and black on the other. When a piece is surrounded by its opponents on both the left and right sides, or both the top and bottom, it is said to be captured and its color is flipped. On your turn, you must capture at least one of your opponent's pieces. The game ends when either user has no more valid moves. The win is assigned to the person with the most pieces. Implement the OOD for Othello.
-8.9 Design the data structures and algorithms for in-memory file system. Illustrate with an example in code where possible.
-8.10 Design and implement a hash table, which uses chaining (linked lists) to handle collisions.
+8.1 Design a data structure for a generic deck of cards. How would you subclass the data structure to implement blackjack.  
+8.2 Imagine a call center with three levels of employees: respondent, manager, and director. An incoming call must be first assigned to a respondent who is free. If the respondent can't handle the call, he or she must escalate the call to a manager. If the manager is not free or not able to handle it, then the call should be escalated to a director. Design the data structures for this problem, and implement a method dispatchCall() which assigns a call to the first available employee.  
+8.3 Design a musical jukebox using OO principles.  
+8.4 Design a parking lot using OO principles.  
+8.5 Design data structures for an online book reader system.  
+8.6 Design data structures and an algorithm for a jigsaw puzzle. You can assume that you have a fitsWith method which when passed two puzzle pieces return true if the two pieces belong together.  
+8.7 Design a chat server. In particular, provide details about the various backend components, classes, and methods. What would be the hardest problems to solve?  
+8.8 Othello is played as follows. Each Othello piece is white on one side and black on the other. When a piece is surrounded by its opponents on both the left and right sides, or both the top and bottom, it is said to be captured and its color is flipped. On your turn, you must capture at least one of your opponent's pieces. The game ends when either user has no more valid moves. The win is assigned to the person with the most pieces. Implement the OOD for Othello.  
+8.9 Design the data structures and algorithms for in-memory file system. Illustrate with an example in code where possible.  
+8.10 Design and implement a hash table, which uses chaining (linked lists) to handle collisions.  
 
 ##### 9. Recursion and DP
 
