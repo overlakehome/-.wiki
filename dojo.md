@@ -151,6 +151,14 @@ for (i = 100; i >= 0: --i)
 17.2 Write a program to determine if someone has won a game of tic-tac-toe.  
 17.3 Write a method to compute the number of trailing zeros in n factorial.  
 17.4 Write a method to find the maximum of two numbers.  
+17.5 The Game of Master Mind is played as follows:  
+The computer has four slots, and each slot will contain a ball that is red (R), yellow (Y), green (G), or blue (B). For example, the computer might have RGGB (Slot #1 is red, Slot #2 and #3 are green, Slot #4 is blue).
+When you guess the correct color for the correct slot, you get a "hit". If you guess a color that exists but in the wrong slot, you get a "pseudo-hit". Note that a slot that is a hit can never count as a pseudo-hit. e.g.
+If the actual solution is RGBY and you guess GGRR, you have one hit and one pseudo-hit. Write a method that given a guess and a solution, return the number of hits and pseudo-hits.  
+Given an array of integers, write a method to find indices m and n such that if you sorted elements m through n, the entire array would be sorted. Minimize n - m (that is, find the smallest such sequence). e.g.  
+INPUT: 1, 2, 4, 7, 10, 11, 7, 12, 6, 7, 16, 18, 19  
+OUTPUT: 3, 9  
+17.7 Given any integer, print an English phrase that describes the integer (e.g. "One Thousand. Two Hundred Thirty Four").  
 17.8 Given an array of integers (both positive and negative), write a program to find the max sum sub-array (contiguous sequence).  
 17.11 Given a method rand5() that generates a random number between 1 and 5 (inclusive), write a method that generates a random number between 1 and 7 (inclusive).  
 17.13 Write a method to convert a binary tree to a doubly linked list. Keep the values in order while converting in-place.  
