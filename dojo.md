@@ -145,6 +145,15 @@ for (i = 100; i >= 0: --i)
 12.5 How would you test a pen?  
 12.6 How would you test an ATM in a distributed banking system?  
 
+##### 17. Moderate Problems
+
+17.2 Write a program to determine if someone has won a game of tic-tac-toe.
+17.3 Write a method to compute the number of trailing zeros in n factorial.
+17.4 Write a method to find the maximum of two numbers.
+17.8 Given an array of integers (both positive and negative), write a program to find the max sum sub-array (contiguous sequence).
+17.11 Given a method rand5() that generates a random number between 1 and 5 (inclusive), write a method that generates a random number between 1 and 7 (inclusive).
+17.13 Write a method to convert a binary tree to a doubly linked list. Keep the values in order while converting in-place.
+
 ##### 18. Hard Problems
 
 18.1 Write a method that adds two numbers. You should not use the addition (+) arithmetic operator.  
