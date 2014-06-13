@@ -145,6 +145,15 @@ for (i = 100; i >= 0: --i)
 12.5 How would you test a pen?  
 12.6 How would you test an ATM in a distributed banking system?  
 
+##### 14. Java
+
+14.1 In terms of inheritance, what is the effect of keeping a constructor private?  
+14.2 In Java, does the finally block get executed if we insert a return statement inside the try block of a try-catch-finally?  
+14.3 What is the difference between final, finally, and finalize?  
+14.4 What is the difference between templates in C++ and generics in Java.  
+14.5 What is reflection is in Java? How useful is it?  
+14.6 Implement a CircularArray class that supports an array-like data structure, which can be effectively rotated. The class should use a generic type, and should support iteration via the standard for (Object o : circularArray) notation.  
+
 ##### 16. Threads & Locks
 
 16.1 What's the difference between a thread and a process?  
