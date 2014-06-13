@@ -126,11 +126,11 @@ for (i = 100; i >= 0: --i)
     printf("%d\n", i);
 ```
 
-12.2 You are given the source to an app which crashes when it is run. After running it 10 times in a debugger, you find it never crashes in the same place. The app is single threaded, and uses only the C standard library. What programming errors could be causing this crash? How would you test each one?
-12.3 We have the following method used in a chess game: boolean canMoveTo(int x, int y). This method is part of the Piece class and returns whether or not the piece can move to position (x, y). Explain how you would test this method.
-12.4 How would you load test a webpage without using any test tools?
-12.5 How would you test a pen?
-12.6 How would you test an ATM in a distributed banking system?
+12.2 Given an app that crashes occasionally (1 out of 100 times), how would you get to the root cause? How would you test it? uses single-threaded CRT library.  
+12.3 Given a method boolean canMoveTo(int x, int y), which is part of the Piece class, and tells if one can place a piece at position(x, y), how would you test it?  
+12.4 How would you load test a web page without using any test tools?  
+12.5 How would you test a pen?  
+12.6 How would you test an ATM in a distributed banking system?  
 
 ##### 18. Hard Problems
 
