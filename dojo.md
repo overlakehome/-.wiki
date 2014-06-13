@@ -147,9 +147,8 @@ for (i = 100; i >= 0: --i)
 
 ##### 16. Threads & Locks
 
-What's the difference between a thread and a process?
-How would you measure the time spent in a context switch?
-
+16.1 What's the difference between a thread and a process?  
+16.2 How would you measure the time spent in a context switch?  
 16.3 Implement a dining philosopher method that avoids deadlocks over the chopsticks at a round table.  
 16.4 Design a class which provides a lock only if there are no possible deadlocks.  
 16.5 Given an instance of class Foo, three different threads can execute first, second, and third methods in order.
