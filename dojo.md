@@ -160,7 +160,9 @@ INPUT: 1, 2, 4, 7, 10, 11, 7, 12, 6, 7, 16, 18, 19
 OUTPUT: 3, 9  
 17.7 Given any integer, print an English phrase that describes the integer (e.g. "One Thousand. Two Hundred Thirty Four").  
 17.8 Given an array of integers (both positive and negative), write a program to find the max sum sub-array (contiguous sequence).  
+17.9 Design a method to find the frequency of occurrences of any given word in a book.  
 17.11 Given a method rand5() that generates a random number between 1 and 5 (inclusive), write a method that generates a random number between 1 and 7 (inclusive).  
+17.12 Write a program to find all pairs of integers within an array which sum to a certain value.  
 17.13 Write a method to convert a binary tree to a doubly linked list. Keep the values in order while converting in-place.  
 
 ##### 18. Hard Problems
