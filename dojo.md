@@ -150,8 +150,8 @@ for (i = 100; i >= 0: --i)
 What's the difference between a thread and a process?
 How would you measure the time spent in a context switch?
 In the famous dining philosophers problem, a bunch of philosophers are sitting around a circular table with one chopstick between each of them. A philosopher needs both chopsticks to eat and always picks up the left chopstick before the right one. A deadlock could potentially occur if all the philosophers reached for the left chopstick at the same time. Using threads and locks, implement a simulation of the dining philosophers problem that prevents deadlocks.
-Design a class which provides a lock only if there are no possible deadlocks.
 
+16.4 Design a class which provides a lock only if there are no possible deadlocks.  
 16.5 Given an instance of class Foo, three different threads can execute first, second, and third methods in order.
 ```java
 public class Foo {
@@ -161,7 +161,7 @@ public class Foo {
 }
 ```
 
-16.6 Given an instance of a class with a synchronized method A and a normal method B, can two threads can execute A at the same time? Can two threads execute A and B at the same time?
+16.6 Given an instance of a class with a synchronized method A and a normal method B, can two threads can execute A at the same time? Can two threads execute A and B at the same time?  
 
 ##### 17. Moderate Problems
 
