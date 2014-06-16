@@ -11,3 +11,8 @@
 * http://www.cs.hmc.edu/csforall/FunctionalProgrammingDeux/functionalprogrammingdeux.html
 * http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html
 * http://www.opensourceforu.com/2012/05/functional-programming-and-python/
+
+##### iPython
+
+* http://cloud.sagemath.com
+* http://nbviewer.ipython.org/github/henry4j/-/blob/master/pythonista/kaggle.ipynb
