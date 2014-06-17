@@ -1,3 +1,10 @@
+
+##### Idiomatic Python
+
+*
+
+##### Ref
+
 * http://docs.python.org/3/library/itertools.html#itertools-recipes
 * http://docs.python.org/3/library/functools.html
 * http://interactivepython.org/runestone/static/thinkcspy/toc.html
