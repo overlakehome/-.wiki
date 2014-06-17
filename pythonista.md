@@ -1,15 +1,13 @@
-
 ##### Idiomatic Python
 
-*
+* http://cscircles.cemc.uwaterloo.ca/visualize
+* http://cscircles.cemc.uwaterloo.ca/cheatsheet/
 
 ##### Ref
 
 * http://docs.python.org/3/library/itertools.html#itertools-recipes
 * http://docs.python.org/3/library/functools.html
 * http://interactivepython.org/runestone/static/thinkcspy/toc.html
-* http://cscircles.cemc.uwaterloo.ca/visualize
-* http://cscircles.cemc.uwaterloo.ca/cheatsheet/
 * http://pythontutor.com/visualize.html
 * http://cscircles.cemc.uwaterloo.ca/12-tips/
 * http://stephensugden.com/crash_into_python/
