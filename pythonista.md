@@ -15,7 +15,7 @@
 * http://hackab.it/2013/05/thinking-functional-programming/
 * http://www.cs.hmc.edu/csforall/FunctionalProgrammingDeux/functionalprogrammingdeux.html
 * http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html
-* http://www.opensourceforu.com/2012/05/functional-programming-and-python/
+* http://www.opensourceforu.com/2012/05/functional-programming-and-python/ - python 2.6
 
 ##### iPython
 
