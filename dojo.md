@@ -11,7 +11,7 @@
 ##### 1. Arrays and Strings
 
 1.1 Write a program to determine if a string has all unique characters.  
-    What if you cannot use additional data structures? [henry](http://ideone.com/sYfu9m)  
+    What if you cannot use additional data structures? [henry](http://ideone.com/sYfu9m), [py](http://cscircles.cemc.uwaterloo.ca/visualize#code=from+functools+import+reduce%0Ah+%3D+reduce(lambda+h,+e%3A+h.update(%7Be+%3A+1%2Bh.get(e,+0)%7D)+or+h,+'aba',+%7B%7D)%0Aprint(h)&mode=display&raw_input=&curInstr=12)  
 1.2 Write a function, void reverse(char* str), which reverses a null-terminated string. [henry](http://ideone.com/YcU4fh)  
 1.3 Write a program to determine if a string is a permutation of the other. [henry](http://ideone.com/F8z77b)  
 1.4 Write a method to replace all spaces in a string with %20. [henry](http://ideone.com/7mILyX)  
