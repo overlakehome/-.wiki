@@ -12,7 +12,7 @@
 * http://cscircles.cemc.uwaterloo.ca/12-tips/
 * http://stephensugden.com/crash_into_python/
 * http://anandology.com/python-practice-book/functional-programming.html
-* http://hackab.it/2013/05/thinking-functional-programming/
+* http://hackab.it/2013/05/thinking-functional-programming/ - thinking in FP.
 * http://www.cs.hmc.edu/csforall/FunctionalProgrammingDeux/functionalprogrammingdeux.html
 * http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html - python 3 quick ref.
 * https://docs.python.org/3/tutorial/datastructures.html - python data structures.
