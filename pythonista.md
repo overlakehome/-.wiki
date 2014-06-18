@@ -2,6 +2,7 @@
 
 * http://cscircles.cemc.uwaterloo.ca/visualize
 * http://cscircles.cemc.uwaterloo.ca/cheatsheet/
+* http://cscircles.cemc.uwaterloo.ca/12-tips/
 
 ##### Ref
 
@@ -9,7 +10,6 @@
 * http://docs.python.org/3/library/functools.html
 * http://interactivepython.org/runestone/static/thinkcspy/toc.html
 * http://pythontutor.com/visualize.html
-* http://cscircles.cemc.uwaterloo.ca/12-tips/
 * http://stephensugden.com/crash_into_python/
 * http://anandology.com/python-practice-book/functional-programming.html
 * http://hackab.it/2013/05/thinking-functional-programming/ - thinking in FP.
