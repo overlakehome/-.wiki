@@ -4,6 +4,10 @@
 * http://cscircles.cemc.uwaterloo.ca/cheatsheet/
 * http://cscircles.cemc.uwaterloo.ca/12-tips/
 
+##### Python 1-liners
+
+* http://code.activestate.com/recipes/277600-one-liner-frequency-count/
+
 ##### Ref
 
 * http://docs.python.org/3/library/itertools.html#itertools-recipes
