@@ -7,6 +7,7 @@
 ##### Python 1-liners
 
 * http://code.activestate.com/recipes/277600-one-liner-frequency-count/
+* http://martin-thoma.com/python-one-liners-for-project-euler/
 
 ##### Ref
 
