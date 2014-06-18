@@ -8,6 +8,7 @@
 
 * http://code.activestate.com/recipes/277600-one-liner-frequency-count/
 * http://martin-thoma.com/python-one-liners-for-project-euler/
+* http://stackoverflow.com/questions/4935957/fibonacci-numbers-with-an-one-liner-in-python-3
 
 ##### Ref
 
