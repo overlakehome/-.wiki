@@ -12,6 +12,7 @@
 
 ```python
 first_or_none = next((x for x in some_list if match(x)), None)
+mode = max(dict((x, v.count(x)) for x in v).items(), key=lambda i: i[1])[0]
 ```
 
 ##### Ref
