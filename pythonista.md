@@ -9,6 +9,8 @@
 * http://code.activestate.com/recipes/277600-one-liner-frequency-count/
 * http://martin-thoma.com/python-one-liners-for-project-euler/
 * http://stackoverflow.com/questions/4935957/fibonacci-numbers-with-an-one-liner-in-python-3
+* http://stackoverflow.com/questions/7076108/sorting-the-content-of-a-dictionary-by-the-value-and-by-the-key
+* http://stackoverflow.com/questions/268272/getting-key-with-maximum-value-in-dictionary
 
 ```python
 first_or_none = next((x for x in some_list if match(x)), None)
