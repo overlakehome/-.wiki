@@ -10,6 +10,10 @@
 * http://martin-thoma.com/python-one-liners-for-project-euler/
 * http://stackoverflow.com/questions/4935957/fibonacci-numbers-with-an-one-liner-in-python-3
 
+```python
+first_or_none = next((x for x in some_list if match(x)), None)
+```
+
 ##### Ref
 
 * http://docs.python.org/3/library/itertools.html#itertools-recipes
