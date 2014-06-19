@@ -14,6 +14,10 @@
 * http://stackoverflow.com/questions/7197315/5-maximum-values-in-a-python-dictionary
 
 ```python
+d = {'x': 1, 'y': 2, 'z': 3}
+%timeit -n 1000 -r 100 {k:d[k] for k in d.keys() - {'z', 'x'}}
+%timeit -n 1000 -r 100 {k:v for k, v in a.items() if k not in ('z', 'x')}
+
 first_or_none = next((x for x in some_list if match(x)), None)
 mode = max(dict((x, v.count(x)) for x in v).items(), key=lambda i: i[1])[0]
 max(A, key=A.get)
