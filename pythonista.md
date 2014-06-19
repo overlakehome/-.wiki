@@ -17,6 +17,7 @@ mode = max(dict((x, v.count(x)) for x in v).items(), key=lambda i: i[1])[0]
 
 ##### Ref
 
+* http://nbviewer.ipython.org/urls/bitbucket.org/hrojas/learn-pandas/raw/master/lessons/Python_101.ipynb
 * http://docs.python.org/3/library/itertools.html#itertools-recipes
 * http://docs.python.org/3/library/functools.html
 * http://interactivepython.org/runestone/static/thinkcspy/toc.html
