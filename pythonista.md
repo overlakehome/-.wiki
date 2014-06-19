@@ -11,10 +11,15 @@
 * http://stackoverflow.com/questions/4935957/fibonacci-numbers-with-an-one-liner-in-python-3
 * http://stackoverflow.com/questions/7076108/sorting-the-content-of-a-dictionary-by-the-value-and-by-the-key
 * http://stackoverflow.com/questions/268272/getting-key-with-maximum-value-in-dictionary
+* http://stackoverflow.com/questions/7197315/5-maximum-values-in-a-python-dictionary
 
 ```python
 first_or_none = next((x for x in some_list if match(x)), None)
 mode = max(dict((x, v.count(x)) for x in v).items(), key=lambda i: i[1])[0]
+max(A, key=A.get)
+sorted(A, key=A.get, reverse=True)[:5]
+import heapq
+heapq.nlargest(5, A, key=A.get)
 ```
 
 ##### Ref
