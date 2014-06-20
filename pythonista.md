@@ -36,6 +36,7 @@ def read_data(location):
 
 ##### Ref
 
+* http://www.tutorialspoint.com/python/python_dictionary.htm
 * http://chimera.labs.oreilly.com/books/1230000000393/ch01.html
 * http://nbviewer.ipython.org/urls/bitbucket.org/hrojas/learn-pandas/raw/master/lessons/Python_101.ipynb
 * http://docs.python.org/3/library/itertools.html#itertools-recipes
