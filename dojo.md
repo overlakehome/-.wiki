@@ -1,6 +1,6 @@
 ##### [Questions from Cracking the Coding Interview](https://github.com/henry4j/-/blob/master/man/questions.md) - [My Code](http://ideone.com/myrecent)
 * [Traverse Bi-tree in Java](http://ideone.com/bn49V7), and [Traverse Bi-tree in Ruby](http://ideone.com/AyUIVP)
-* Programming Recipes: [1ruby](http://github.com/overlakehome/-/wiki/1ruby) and [1python](http://github.com/overlakehome/-/wiki/pythonista), [proc](https://coderwall.com/p/qfh2ua), [& operator](http://ablogaboutcode.com/2012/01/04/the-ampersand-operator-in-ruby/), [Lambda and & operator](http://www.elonflegenheimer.com/2012/07/08/understanding-ruby-closures.html)
+* Programming Recipes: [1ruby](http://github.com/overlakehome/-/wiki/1ruby), [1python](http://github.com/overlakehome/-/wiki/pythonista), [proc](https://coderwall.com/p/qfh2ua), [& operator](http://ablogaboutcode.com/2012/01/04/the-ampersand-operator-in-ruby/), [Lambda and & operator](http://www.elonflegenheimer.com/2012/07/08/understanding-ruby-closures.html)
 
 ##### 0. Discrete Math 이산 수학
   * a _k_-combination of a set S is a subset of _k_ distinct elements of S, and the # of k-combinations is equals to the binomial coefficient, <b>n! / (k! * (n-k)!)</b>.
