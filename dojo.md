@@ -1,6 +1,6 @@
 ##### [Questions from Cracking the Coding Interview](https://github.com/henry4j/-/blob/master/man/questions.md) - [My Code](http://ideone.com/myrecent)
 * [Traverse Bi-tree in Java](http://ideone.com/bn49V7), and [Traverse Bi-tree in Ruby](http://ideone.com/AyUIVP)
-* 문법: https://github.com/overlakehome/-/wiki/1ruby
+* 문법: [1ruby](http://github.com/overlakehome/-/wiki/1ruby) and [1python](http://github.com/overlakehome/-/wiki/pythonista)
   * [proc](https://coderwall.com/p/qfh2ua), [& operator](http://ablogaboutcode.com/2012/01/04/the-ampersand-operator-in-ruby/), [Lambda n & operator](http://www.elonflegenheimer.com/2012/07/08/understanding-ruby-closures.html)
 
 ##### 0. Discrete Math 이산 수학
