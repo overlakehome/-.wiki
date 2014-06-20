@@ -24,6 +24,13 @@ max(A, key=A.get)
 sorted(A, key=A.get, reverse=True)[:5]
 import heapq
 heapq.nlargest(5, A, key=A.get)
+
+def read_data(location):
+    if location.startswith(('http:', 'https:', 'ftp:')):
+        return urlopen(location).read()
+    else:
+        with open(location) as f:
+            return f.read()
 ```
 
 ##### Ref
