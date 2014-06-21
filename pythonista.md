@@ -1,8 +1,7 @@
 ##### Idiomatic Python
 
 * http://cscircles.cemc.uwaterloo.ca/visualize vs. http://pythontutor.com/visualize.html
-* http://cscircles.cemc.uwaterloo.ca/cheatsheet/
-* http://cscircles.cemc.uwaterloo.ca/12-tips/
+* http://cscircles.cemc.uwaterloo.ca/cheatsheet/ and http://cscircles.cemc.uwaterloo.ca/12-tips/
 
 ##### Python 1-liners
 
