@@ -10,7 +10,7 @@
 ##### 1. Arrays and Strings
 
 1.1 Write a program to determine if a string has all unique characters.  
-    What if you cannot use additional data structures? [henry](http://ideone.com/sYfu9m), [py1](http://goo.gl/cnLeP6)  
+    What if you cannot use additional data structures? [rb](http://ideone.com/sYfu9m), [py](http://goo.gl/cnLeP6)  
 1.2 Write a function, void reverse(char* str), which reverses a null-terminated string. [henry](http://ideone.com/YcU4fh)  
 1.3 Write a program to determine if a string is a permutation of the other. [henry](http://ideone.com/F8z77b)  
 1.4 Write a method to replace all spaces in a string with %20. [henry](http://ideone.com/7mILyX)  
