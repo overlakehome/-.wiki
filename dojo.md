@@ -7,10 +7,10 @@
   * a _k_-permutation of a set S is an ordered sequence of k distinct elements of S, and the # of _k_-permutation of n objects is denoted variously <sub>n</sub>P<sub>k</sub>, P<sub>n,k</sub>, and P(n,k), and its value is given by <b>n! / (n-k)!</b>.
   * [how many ways are there to merge N companies](http://placementsindia.blogspot.jp/2007/12/solutions-to-few-google-top-interview.html)? `C(n,2)*C(n-1,2)*...*C(2,2) = n!*(n-1)!/(2**(n-1))`
 
-##### 1. Arrays and Strings
+##### 1. Arrays and Strings - [python notebook](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode1.ipynb)
 
 1.1 Write a program to determine if a string has all unique characters.  
-    What if you cannot use additional data structures? [rb](http://ideone.com/sYfu9m), [py](http://goo.gl/cnLeP6)  
+    What if you cannot use additional data structures? [rb](http://ideone.com/sYfu9m)    
 1.2 Write a function, void reverse(char* str), which reverses a null-terminated string. [rb](http://ideone.com/YcU4fh)  
 1.3 Write a program to determine if a string is a permutation of the other. [rb](http://ideone.com/F8z77b)  
 1.4 Write a method to replace all spaces in a string with %20. [henry](http://ideone.com/7mILyX)  
