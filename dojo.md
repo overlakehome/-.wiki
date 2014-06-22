@@ -13,42 +13,42 @@
     What if you cannot use additional data structures? [rb](http://ideone.com/sYfu9m)    
 1.2 Write a function, void reverse(char* str), which reverses a null-terminated string. [rb](http://ideone.com/YcU4fh)  
 1.3 Write a program to determine if a string is a permutation of the other. [rb](http://ideone.com/F8z77b)  
-1.4 Write a method to replace all spaces in a string with %20. [henry](http://ideone.com/7mILyX)  
+1.4 Write a method to replace all spaces in a string with %20. [rb](http://ideone.com/7mILyX)  
 1.5 Write a method to compress a string using counts of repeated chars, e.g., aabcccccaaa becomes a2b1c5a3.  
-1.6 Given an image represented by an NxN matrix, write a method to rotate the image by 90 degrees; in-place, in O(1) space. [henry](http://ideone.com/N48c72)  
-1.7 Given an NxN matrix, write a program to set entire row and column to 0 if an element has a value of 0. [henry](http://ideone.com/HX28Ok)  
-1.8 Given two strings, write a program to determine if a string is a rotation of the other using isSubstring method. [henry](http://ideone.com/iIhGT4)  
+1.6 Given an image represented by an NxN matrix, write a method to rotate the image by 90 degrees; in-place, in O(1) space. [rb](http://ideone.com/N48c72)  
+1.7 Given an NxN matrix, write a program to set entire row and column to 0 if an element has a value of 0. [rb](http://ideone.com/HX28Ok)  
+1.8 Given two strings, write a program to determine if a string is a rotation of the other using isSubstring method. [rb](http://ideone.com/iIhGT4)  
 
 ##### 2. Linked Lists
 
-2.1 Write code to remove duplicates from an unsorted linked list. What if you cannot use a temporary buffer? [henry](http://ideone.com/fMom0l)  
-2.2 Implement an algorithm to find the k-th to last element of a singly linked list. [henry](http://ideone.com/WAiYVn)  
-2.3 Given access only to a node, implement an algorithm to delete that node in the middle of a singly linked list. [henry](http://ideone.com/YDjYUu)  
-2.4 Write a program to partition a linked list around a value of x, such that all nodes less than x come before all nodes greater than or equal to x. [henry](http://ideone.com/F7PWKX)  
-2.5 Given two decimal numbers in a linked list where each node contains a single digit, write a program that sums up two numbers. [henry](http://ideone.com/qqndiw)  
-2.6 Given a circular linked list, implement an algorithm which returns the node at the beginning of the loop. e.g., INPUT: a -> b -> c -> d -> e -> c, and OUTPUT: c. [henry](http://ideone.com/j3nVwv)  
-2.7 Implement a method to check if a linked list is a palindrome. [henry](http://ideone.com/RKU8u3)  
+2.1 Write code to remove duplicates from an unsorted linked list. What if you cannot use a temporary buffer? [rb](http://ideone.com/fMom0l)  
+2.2 Implement an algorithm to find the k-th to last element of a singly linked list. [rb](http://ideone.com/WAiYVn)  
+2.3 Given access only to a node, implement an algorithm to delete that node in the middle of a singly linked list. [rb](http://ideone.com/YDjYUu)  
+2.4 Write a program to partition a linked list around a value of x, such that all nodes less than x come before all nodes greater than or equal to x. [rb](http://ideone.com/F7PWKX)  
+2.5 Given two decimal numbers in a linked list where each node contains a single digit, write a program that sums up two numbers. [rb](http://ideone.com/qqndiw)  
+2.6 Given a circular linked list, implement an algorithm which returns the node at the beginning of the loop. e.g., INPUT: a -> b -> c -> d -> e -> c, and OUTPUT: c. [rb](http://ideone.com/j3nVwv)  
+2.7 Implement a method to check if a linked list is a palindrome. [rb](http://ideone.com/RKU8u3)  
 
 ##### 3. Stacks and Queues
 
 3.1 Implement three stacks using a single array.  
-3.2 Design a stack that has a min function that returns the minimum element in addition to push and pop. Push, pop, and min should all operate in O(1) time. [henry](http://ideone.com/VtFtJc)  
+3.2 Design a stack that has a min function that returns the minimum element in addition to push and pop. Push, pop, and min should all operate in O(1) time. [rb](http://ideone.com/VtFtJc)  
 3.3 Imagine a literal stack of plates. If the stack gets too high, it might topple. Therefore, in real life, we would likely start a new stack when the previous stack exceeds some threshold. Implement a data structure SetOfStacks that mimics this. SetOfStacks should be composed of several stacks and should create a new stack once the previous one exceeds capacity. SetOfStacks.push() and SetOfStacks.pop() should behave identically to a single stack (that is, pop() should return the same values as it would if there were just a single stack). Implement a function popAt(int index) which performs a pop operation on a specific sub-stack.  
-3.4 Write a program that solves the tower of Hanoi puzzle of N disks between three rods. [henry](http://ideone.com/DFriin)  
-3.5 Implement a queue using two stacks. [henry](http://ideone.com/d7nNM2)  
-3.6 Write a program to sort a stack in ascending order with biggest items on top. You may use additional stacks to hold items, but you may not copy the elements into any other dsta structure such as an array. The stack supports the following operations: push, pop, peek, and isEmpty. [henry](http://ideone.com/nFhk5z)  
-3.7 An animal shelter holds only dogs and cats, and operations on a strictly "first in, first out" basis. People must adopt either the oldest (based on the arrival time) of all animals at the shelter, or they can select whether they would prefer a dog or a cat (and will receive the oldest animal of that type). They cannot select which speicific animal they would like. Create the data structures to maintain this system and implement operations such as enqueue, dequeueAny, dequeueDog, and dequeueCat. You may use the LinkedList data structure. [henry](http://ideone.com/rK7jDy)  
+3.4 Write a program that solves the tower of Hanoi puzzle of N disks between three rods. [rb](http://ideone.com/DFriin)  
+3.5 Implement a queue using two stacks. [rb](http://ideone.com/d7nNM2)  
+3.6 Write a program to sort a stack in ascending order with biggest items on top. You may use additional stacks to hold items, but you may not copy the elements into any other dsta structure such as an array. The stack supports the following operations: push, pop, peek, and isEmpty. [rb](http://ideone.com/nFhk5z)  
+3.7 An animal shelter holds only dogs and cats, and operations on a strictly "first in, first out" basis. People must adopt either the oldest (based on the arrival time) of all animals at the shelter, or they can select whether they would prefer a dog or a cat (and will receive the oldest animal of that type). They cannot select which speicific animal they would like. Create the data structures to maintain this system and implement operations such as enqueue, dequeueAny, dequeueDog, and dequeueCat. You may use the LinkedList data structure. [rb](http://ideone.com/rK7jDy)  
 
 ##### 4. Trees and Graphs
 
-4.1 Implement a function to check if a binary tree is balanced. For the purposes of this question, a balanced tree is defined to be a tree such that the heights of two subtrees of any node never differ by more than one. [henry](http://ideone.com/4u6KQG)  
-4.2 Given a directed graph, design an algorithm to find out whether there is a route between two nodes. [henry](http://ideone.com/ZCnEYV)  
-4.3 Given a sorted (increasing order) array, implement an algorithm to create a binary search tree with minimal height. [henry](http://ideone.com/4u6KQG)  
+4.1 Implement a function to check if a binary tree is balanced. For the purposes of this question, a balanced tree is defined to be a tree such that the heights of two subtrees of any node never differ by more than one. [rb](http://ideone.com/4u6KQG)  
+4.2 Given a directed graph, design an algorithm to find out whether there is a route between two nodes. [rb](http://ideone.com/ZCnEYV)  
+4.3 Given a sorted (increasing order) array, implement an algorithm to create a binary search tree with minimal height. [rb](http://ideone.com/4u6KQG)  
 4.4 Given a binary tree, design an algorithm which creates a linked list of all the nodes at each depth, e.g., if you have a tree with depth D, you will have D linked lists.  
-4.5 Implement a function to check if a binary tree is a binary search tree. [henry](http://ideone.com/4u6KQG)  
-4.6 Design an algorithm to find the next node (i.e., in-order successor) of a given node in a binary search tree. You may assume that each node has a link to its parents. [henry](http://ideone.com/cwCNaF)  
-4.7 Design an algorithm to find the first common ancestor of the nodes in a binary tree. Avoid storing additional nodes in a data structure. Note: this is not necessarily a binary search tree. [henry](http://ideone.com/MBrgSv)  
-4.8 You have two very large binary trees: T1 with millions of nodes, and T2 with hundreds of nodes. Design an algorithm to decide if T2 is a subtree of T1. A tree T2 is a subtree of T1 if there exists a node in T1 such that the subtree of n is identical to T2. i.e., if you cut off the tree at node n, the two trees would be identical. [henry](http://ideone.com/vK7T6a)  
+4.5 Implement a function to check if a binary tree is a binary search tree. [rb](http://ideone.com/4u6KQG)  
+4.6 Design an algorithm to find the next node (i.e., in-order successor) of a given node in a binary search tree. You may assume that each node has a link to its parents. [rb](http://ideone.com/cwCNaF)  
+4.7 Design an algorithm to find the first common ancestor of the nodes in a binary tree. Avoid storing additional nodes in a data structure. Note: this is not necessarily a binary search tree. [rb](http://ideone.com/MBrgSv)  
+4.8 You have two very large binary trees: T1 with millions of nodes, and T2 with hundreds of nodes. Design an algorithm to decide if T2 is a subtree of T1. A tree T2 is a subtree of T1 if there exists a node in T1 such that the subtree of n is identical to T2. i.e., if you cut off the tree at node n, the two trees would be identical. [rb](http://ideone.com/vK7T6a)  
 4.9 Given a binary tree in which each node contains a value. Design an algorithm to print all paths which sum to a given value. Note that a path can start or end anywhere in the tree. [hylee](http://ideone.com/tHrNC0)  
 
 ##### 5. Bit Operations
