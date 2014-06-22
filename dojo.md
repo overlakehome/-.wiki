@@ -9,7 +9,7 @@
 
 ##### 1. Arrays and Strings - [python notebook](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode1.ipynb)
 
-1.1 Write a program to determine if a string has all unique characters.  
+1.1 Write a program to determine if a string has all unique characters.
     What if you cannot use additional data structures? [rb](http://ideone.com/sYfu9m)    
 1.2 Write a function, void reverse(char* str), which reverses a null-terminated string. [rb](http://ideone.com/YcU4fh)  
 1.3 Write a program to determine if a string is a permutation of the other. [rb](http://ideone.com/F8z77b)  
