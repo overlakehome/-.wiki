@@ -9,12 +9,12 @@
 
 ```python
 l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
-d = dict((e, l.count(e)) for e in l).items()
+d = dict((e, l.count(e)) for e in l)
 mode = max(d.items(), key=lambda kv: kv[1])[0]
 mode = max(d, key=d.get)
 
 sorted(d.items(), key=lambda n: (n[1], n[0]))
-sorted(d.items(), key=itemgetter(1, 0), reverse=True)
+sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator import itemgetter
 
 sorted(d, key = d.get, reverse = True)[:5]
 heapq.nlargest(5, d, key = d.get) # requires import heapq
