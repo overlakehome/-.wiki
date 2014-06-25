@@ -5,7 +5,6 @@
 
 ##### Python 1-liners
 
-* http://stackoverflow.com/questions/4935957/fibonacci-numbers-with-an-one-liner-in-python-3
 * http://stackoverflow.com/questions/7076108/sorting-the-content-of-a-dictionary-by-the-value-and-by-the-key
 * http://stackoverflow.com/questions/268272/getting-key-with-maximum-value-in-dictionary
 * http://stackoverflow.com/questions/7197315/5-maximum-values-in-a-python-dictionary
