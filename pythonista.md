@@ -81,6 +81,8 @@ fib(-1) == None
 fib = lambda n, memo={0:0, 1:1}: memo.get(n) or memo.setdefault(n, fib(n-1, memo) + fib(n-2, memo)) if n >= 0 else None
 fib(-1) == None
 
+fib = lambda n: reduce(lambda r, n: [r[1], r[0] + r[1]], range(n), [0, 1])[0]
+
 @lru_cache(maxsize = None)
 def fib(n):
   return fib(n-1) + fib(n-2) if > 1 else n
