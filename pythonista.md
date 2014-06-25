@@ -10,9 +10,16 @@
 ```python
 l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
 d = dict((e, l.count(e)) for e in l)
-mode = max(d.items(), key=lambda kv: kv[1])[0]
+def histogram(l):
+    d = {}
+    for e in l:
+        d[e] = d.get(e, 0) + 1
+    return d
+d = histogram(l)
+mode1 = max(d.items(), key=lambda kv: kv[1])[0]
 mode5 = max(d, key=d.get, reverse=True)[:5]
 mode6 = heapq.nlargest(6, d, key=d.get) # requires import heapq
+sorted(d, key=d.get, reverse=True)
 sorted(d.items(), key=lambda n: (n[1], n[0]), reverse=True)
 sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator import itemgetter
 
