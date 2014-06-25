@@ -11,6 +11,9 @@
 
 ```python
 d = {'x': 1, 'y': 2, 'z': 3}
+sorted(d.items(), key = lambda n: (n[1], n[0]))
+sorted(d.items(), key = itemgetter(1, 0), reverse=True)
+
 %timeit -n 1000 -r 100 {k:d[k] for k in d.keys() - {'z', 'x'}}
 %timeit -n 1000 -r 100 {k:v for k, v in a.items() if k not in ('z', 'x')}
 
