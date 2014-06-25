@@ -23,8 +23,9 @@ sorted(d, key=d.get, reverse=True)
 sorted(d.items(), key=lambda n: (n[1], n[0]), reverse=True)
 sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator import itemgetter
 
-%timeit -n 1000 -r 100 {k:d[k] for k in d.keys() - {'z', 'x'}}
-%timeit -n 1000 -r 100 {k:v for k, v in a.items() if k not in ('z', 'x')}
+{k:d[k] for k in d.keys() - {'z', 'x'}}
+{k:v for k, v in d.items() if k not in ('z', 'x')}
+
 first_or_none = next((x for x in some_list if match(x)), None)
 
 class PriorityQueue:
@@ -118,10 +119,6 @@ def fib():
 # list comprehension
 [i + 1 for i in a if i % 3 == 0] # select and map
 [i for i in [i + 1 for i in a] if i % 3 == 0] # map and select
-```
-
-```python
-sorted_items = sorted(items, key=lambda item: item['width'])
 ```
 
 ```python
