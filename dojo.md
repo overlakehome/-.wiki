@@ -22,7 +22,7 @@
 ##### 2. Linked Lists
 
 2.1 Write code to remove duplicates from an unsorted linked list. What if you cannot use a temporary buffer? [rb](http://ideone.com/fMom0l)  
-2.2 Implement an algorithm to find the k-th to last element of a singly linked list. [rb](http://ideone.com/WAiYVn)  
+2.2 Implement an algorithm to find the k-th last element of a singly linked list. [rb](http://ideone.com/WAiYVn)  
 2.3 Given access only to a node, implement an algorithm to delete that node in the middle of a singly linked list. [rb](http://ideone.com/YDjYUu)  
 2.4 Write a program to partition a linked list around a value of x, such that all nodes less than x come before all nodes greater than or equal to x. [rb](http://ideone.com/F7PWKX)  
 2.5 Given two decimal numbers in a linked list where each node contains a single digit, write a program that sums up two numbers. [rb](http://ideone.com/qqndiw)  
