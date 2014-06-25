@@ -8,12 +8,14 @@
 * http://stackoverflow.com/questions/7197315/5-maximum-values-in-a-python-dictionary
 
 ```python
-d = {'x': 1, 'y': 2, 'z': 3}
-sorted(d.items(), key = lambda n: (n[1], n[0]))
-sorted(d.items(), key = itemgetter(1, 0), reverse=True)
+l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
+d = dict((e, l.count(e)) for e in l).items()
+mode = max(dict((e, l.count(e)) for e in l).items(), key=lambda kv: kv[1])[0]
+mode = max(d, key=d.get)
 
-mode = max(dict((x, v.count(x)) for x in v).items(), key=lambda i: i[1])[0]
-max(d, key = d.get)
+sorted(d.items(), key=lambda n: (n[1], n[0]))
+sorted(d.items(), key=itemgetter(1, 0), reverse=True)
+
 sorted(d, key = d.get, reverse = True)[:5]
 heapq.nlargest(5, d, key = d.get) # requires import heapq
 
