@@ -27,6 +27,18 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 %timeit -n 1000 -r 100 {k:v for k, v in a.items() if k not in ('z', 'x')}
 first_or_none = next((x for x in some_list if match(x)), None)
 
+class PriorityQueue:
+    def __init__(self):
+        self._queue = []
+        self._id = 0
+
+    def push(self, item, priority):
+        heapq.heappush(self._queue, (priority, self._id, item))
+        self._id += 1
+
+    def pop(self):
+        return heapq.heappop(self._queue)[-1]
+
 def read_data(location):
     if location.startswith(('http:', 'https:', 'ftp:')):
         return urlopen(location).read()
