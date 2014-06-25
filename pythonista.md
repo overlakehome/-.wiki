@@ -10,7 +10,7 @@
 ```python
 l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
 d = dict((e, l.count(e)) for e in l).items()
-mode = max(dict((e, l.count(e)) for e in l).items(), key=lambda kv: kv[1])[0]
+mode = max(d.items(), key=lambda kv: kv[1])[0]
 mode = max(d, key=d.get)
 
 sorted(d.items(), key=lambda n: (n[1], n[0]))
