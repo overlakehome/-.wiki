@@ -12,16 +12,16 @@ d = {'x': 1, 'y': 2, 'z': 3}
 sorted(d.items(), key = lambda n: (n[1], n[0]))
 sorted(d.items(), key = itemgetter(1, 0), reverse=True)
 
+mode = max(dict((x, v.count(x)) for x in v).items(), key=lambda i: i[1])[0]
+max(d, key = d.get)
+sorted(d, key = d.get, reverse = True)[:5]
+heapq.nlargest(5, d, key = d.get) # requires import heapq
+
 %timeit -n 1000 -r 100 {k:d[k] for k in d.keys() - {'z', 'x'}}
 %timeit -n 1000 -r 100 {k:v for k, v in a.items() if k not in ('z', 'x')}
 
 first_or_none = next((x for x in some_list if match(x)), None)
-mode = max(dict((x, v.count(x)) for x in v).items(), key=lambda i: i[1])[0]
-max(A, key=A.get)
-sorted(A, key=A.get, reverse=True)[:5]
 
-import heapq
-heapq.nlargest(5, A, key=A.get)
 
 def read_data(location):
     if location.startswith(('http:', 'https:', 'ftp:')):
