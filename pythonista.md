@@ -141,21 +141,20 @@ l = len(s)
 [s[x:y] for x in range(l) for y in range(x,l+1) if p(s[x:y])] 
 ```
 
-##### Python Core
+##### Python Resources
 
+* [SOLID principles in Python](http://www.slideshare.net/DrTrucho/python-solid)
+* [One way to do it? (Ruby vs Python)](http://www.senktec.com/2013/09/one-way-to-do-it/)
+* [Python for Ruby Programmers](http://www.youtube.com/watch?v=PvMDPYSlki4)
 * http://eradman.com/posts/ruby-python.html
 * http://grschafer.com/guides/2013/08/20/ruby-and-python-by-example/
 * http://refcardz.dzone.com/refcardz/core-python
 * [Code like Pythonista](http://speakerdeck.com/astreal/best-practices-and-coding-style-for-python)
-* [Python for Ruby Programmer](http://speakerdeck.com/mleone/python-for-ruby-programmers)
 * [The 'ugliness' of Python](http://wit.io/posts/the-ugliness-of-python)
 * [Port to Python 3](http://www.diveintopython3.net/porting-code-to-python-3-with-2to3.html)
 * [Ruby vs Python](http://www.senktec.com/2013/06/ruby-vs-python/)
-* [One way to do it? (Ruby vs Python)](http://www.senktec.com/2013/09/one-way-to-do-it/)
-* [SOLID principles in Python](http://www.slideshare.net/DrTrucho/python-solid)
-* [Python for Ruby Programmers](http://www.youtube.com/watch?v=PvMDPYSlki4)
 
-#### Resources
+#### Ruby Resources
 
 * http://josepferrandiz.blogspot.com/2012/12/bigger-data-with-ruby-python-and-r.html
 * http://batsov.com/articles/2013/09/03/a-couple-of-useful-extensions-to-rubys-enumerable-module/
