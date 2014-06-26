@@ -153,7 +153,7 @@ l = len(s)
 * [Ruby vs Python](http://www.senktec.com/2013/06/ruby-vs-python/)
 * [One way to do it? (Ruby vs Python)](http://www.senktec.com/2013/09/one-way-to-do-it/)
 * [SOLID principles in Python](http://www.slideshare.net/DrTrucho/python-solid)
-* http://www.youtube.com/watch?v=PvMDPYSlki4
+* [Python for Ruby Programmers](http://www.youtube.com/watch?v=PvMDPYSlki4)
 
 #### Resources
 
