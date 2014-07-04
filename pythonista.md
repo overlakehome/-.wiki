@@ -60,6 +60,7 @@ pip3 install ipython[zmq,qtconsole,notebook,test]
 pip3 install numpy
 pip3 install scipy
 pip3 install pandas
+pip3 install networkx
 pip3 install Cython
 pip3 install patsy
 pip3 install statsmodels
