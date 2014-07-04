@@ -51,7 +51,11 @@ def read_data(location):
 ##### Python Data Science Lab. on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html)
 
 ```bash
-brew install gfortran # brew install gcc
+brew install python3
+brew install gfortran # or, brew install gcc
+curl http://python-distribute.org/distribute_setup.py | python3 
+curl http://raw.github.com/pypa/pip/master/contrib/get-pip.py | python3
+
 pip3 install numpy
 pip3 install scipy
 pip3 install pandas
