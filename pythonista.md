@@ -56,16 +56,14 @@ brew install gfortran # or, brew install gcc
 curl http://python-distribute.org/distribute_setup.py | python3 
 curl http://raw.github.com/pypa/pip/master/contrib/get-pip.py | python3
 
+pip3 install ipython[zmq,qtconsole,notebook,test]
 pip3 install numpy
 pip3 install scipy
 pip3 install pandas
+pip3 install Cython
 pip3 install patsy
 pip3 install statsmodels
-pip3 install Cython
-git clone https://github.com/statsmodels/statsmodels
-cd statsmodels
-pip3 install .
-pip3 install ipython[zmq,qtconsole,notebook,test]
+git clone https://github.com/statsmodels/statsmodels; cd statsmodels; pip3 install .
 ```
 
 ##### Ref
