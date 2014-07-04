@@ -48,7 +48,7 @@ def read_data(location):
             return f.read()
 ```
 
-##### Python Data Science Lab on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html)
+##### Python Data Science Lab. on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html)
 
 ```bash
 brew install gfortran # brew install gcc
