@@ -48,7 +48,7 @@ def read_data(location):
             return f.read()
 ```
 
-##### Python Data Science Lab. on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html)
+##### Python Data Science Lab. on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html) [Mavericks](http://jeetworks.org/setting-up-a-python-scientific-environment-numpy-scipy-pandas-statsmodels-etc-in-os-x-10-9-mavericks/)
 
 ```bash
 brew install python3
