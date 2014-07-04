@@ -65,6 +65,8 @@ pip3 install Cython
 pip3 install patsy
 pip3 install statsmodels
 git clone https://github.com/statsmodels/statsmodels; cd statsmodels; pip3 install .
+
+pip3 install scikit-learn
 ```
 
 ##### Ref
