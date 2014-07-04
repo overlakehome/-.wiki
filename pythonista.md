@@ -48,6 +48,22 @@ def read_data(location):
             return f.read()
 ```
 
+##### Python Data Scientist
+
+```bash
+brew install gfortran # brew install gcc
+pip3 install numpy
+pip3 install scipy
+pip3 install pandas
+pip3 install patsy
+pip3 install statsmodels
+pip3 install Cython
+git clone https://github.com/statsmodels/statsmodels
+cd statsmodels
+pip3 install .
+pip3 install ipython[zmq,qtconsole,notebook,test]
+```
+
 ##### Ref
 
 * http://www.tutorialspoint.com/python/python_dictionary.htm
