@@ -63,6 +63,7 @@ pip3 install pandas
 pip3 install networkx
 pip3 install Cython
 pip3 install patsy
+pip3 install -U rpy2
 pip3 install statsmodels
 git clone http://github.com/statsmodels/statsmodels; cd statsmodels; pip3 install .
 pip3 install scikit-learn
