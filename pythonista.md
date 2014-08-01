@@ -27,7 +27,7 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 {k:d[k] for k in d.keys() - {'z', 'x'}}
 {k:v for k, v in d.items() if k not in ('z', 'x')}
 
-first_or_none = next((x for x in some_list if match(x)), None)
+first_or_none = next((e for e in l if match(e)), None)
 
 class PriorityQueue:
     def __init__(self):
