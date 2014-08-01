@@ -5,7 +5,6 @@
 
 ##### Python 1-liners
 
-* http://stackoverflow.com/questions/7197315/5-maximum-values-in-a-python-dictionary
 * http://docs.python.org/3.1/tutorial/datastructures.html
 
 ```python
