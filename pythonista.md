@@ -20,7 +20,7 @@ d = histogram(l)
 mode1 = max(d, key=d.get)
 mode1 = min(d.items(), key=lambda kv: -kv[1])[0]
 mode6 = heapq.nlargest(6, d, key=d.get) # requires import heapq
-sorted(d, key=d.get, reverse=True)
+mode5 = sorted(d, key=d.get, reverse=True)[:5]
 sorted(d.items(), key=lambda kv: (kv[1], kv[0]), reverse=True)
 sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator import itemgetter
 
