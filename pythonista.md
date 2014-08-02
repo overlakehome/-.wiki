@@ -50,6 +50,16 @@ def read_data(location):
     else:
         with open(location) as f:
             return f.read()
+
+' '.join([word.capitalize() for word in reversed(sentence.split())])
+
+letters = ['a', 'b', 'c']
+[a.capitalize() for a in letters]
+
+capitalize = lambda x: x.capitalize()
+list(map(capitalize, letters))
+
+list(map(str.capitalize, ['a', 'b', 'c']))
 ```
 
 ##### [Stat. Learning in Python](http://www.datarobot.com/blog/category/stat-learning/) on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html) [Mavericks](http://jeetworks.org/setting-up-a-python-scientific-environment-numpy-scipy-pandas-statsmodels-etc-in-os-x-10-9-mavericks/) - [OLS](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/2.ordinary_least_squares_in_python3.ipynb), [multiple/polynomial regression models](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/3.multiple_regression_in_python3.ipynb)
@@ -139,20 +149,6 @@ def fib():
   while True:
     yield a
     a, b = b, a + b
-```
-
-```python
-' '.join([word.capitalize() for word in reversed(sentence.split())])
-```
-
-```python
-letters = ['a', 'b', 'c']
-[a.capitalize() for a in letters]
-
-capitalize = lambda x: x.capitalize()
-list(map(capitalize, letters))
-
-list(map(str.capitalize, ['a', 'b', 'c']))
 ```
 
 ```python
