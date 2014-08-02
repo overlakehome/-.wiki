@@ -37,11 +37,11 @@ class PriorityQueue:
         self._queue = []
         self._id = 0
 
-    def push(self, item, priority):
+    def offer(self, item, priority):
         heapq.heappush(self._queue, (priority, self._id, item))
         self._id += 1
 
-    def pop(self):
+    def poll(self):
         return heapq.heappop(self._queue)[-1]
 
 def read_data(location):
