@@ -5,7 +5,7 @@
 
 ##### Python 1-liners
 
-* [data structures](http://docs.python.org/3/tutorial/datastructures.html), [deque](https://docs.python.org/3/library/collections.html#deque-objects), [heapq](http://docs.python.org/3/library/heapq.html)
+* [data structures](http://docs.python.org/3/tutorial/datastructures.html), [deque](https://docs.python.org/3/library/collections.html#deque-objects), [heapq](http://docs.python.org/3/library/heapq.html), [itertools](http://docs.python.org/3/library/itertools.html#itertools-recipes), [functools](http://docs.python.org/3/library/functools.html)
 
 ```python
 l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
@@ -88,8 +88,6 @@ git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 ins
 * http://www.tutorialspoint.com/python/python_dictionary.htm
 * http://chimera.labs.oreilly.com/books/1230000000393/ch01.html
 * http://nbviewer.ipython.org/urls/bitbucket.org/hrojas/learn-pandas/raw/master/lessons/Python_101.ipynb
-* http://docs.python.org/3/library/itertools.html#itertools-recipes
-* http://docs.python.org/3/library/functools.html
 * http://interactivepython.org/runestone/static/thinkcspy/toc.html
 * http://stephensugden.com/crash_into_python/
 * http://anandology.com/python-practice-book/functional-programming.html
