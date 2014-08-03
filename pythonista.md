@@ -6,7 +6,7 @@
 ##### Python 1-liners
 
 * http://docs.python.org/3.1/tutorial/datastructures.html
-* [deque](http://docs.python.org/3.1/library/collections.html#collections.deque), [heapq](http://docs.python.org/3.2/library/heapq.html)
+* [deque](https://docs.python.org/3/library/collections.html#deque-objects), [heapq](http://docs.python.org/3/library/heapq.html)
 
 ```python
 l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
