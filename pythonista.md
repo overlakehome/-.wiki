@@ -1,7 +1,7 @@
 ##### Idiomatic Python
 
 * http://cscircles.cemc.uwaterloo.ca/visualize vs. http://pythontutor.com/visualize.html
-* [cheatsheet@uwaterloo](http://cscircles.cemc.uwaterloo.ca/cheatsheet/)
+* [cheatsheet@uwaterloo](http://cscircles.cemc.uwaterloo.ca/cheatsheet/), [quick ref.](http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html)
 
 ##### Python 1-liners
 
@@ -93,7 +93,6 @@ git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 ins
 * http://anandology.com/python-practice-book/functional-programming.html
 * http://hackab.it/2013/05/thinking-functional-programming/ - thinking in FP.
 * http://www.cs.hmc.edu/csforall/FunctionalProgrammingDeux/functionalprogrammingdeux.html
-* http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html - python 3 quick ref.
 * http://www.opensourceforu.com/2012/05/functional-programming-and-python/ - python 2.6.
 
 ##### iPython
