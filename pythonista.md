@@ -94,7 +94,6 @@ git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 ins
 * http://hackab.it/2013/05/thinking-functional-programming/ - thinking in FP.
 * http://www.cs.hmc.edu/csforall/FunctionalProgrammingDeux/functionalprogrammingdeux.html
 * http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html - python 3 quick ref.
-* https://docs.python.org/3/tutorial/datastructures.html - python data structures.
 * http://www.opensourceforu.com/2012/05/functional-programming-and-python/ - python 2.6.
 
 ##### iPython
