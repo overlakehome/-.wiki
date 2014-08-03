@@ -1,7 +1,7 @@
 ##### Idiomatic Python
 
 * http://cscircles.cemc.uwaterloo.ca/visualize vs. http://pythontutor.com/visualize.html
-* [cheatsheet@uwaterloo](http://cscircles.cemc.uwaterloo.ca/cheatsheet/), [quick ref.@poznan](http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html)
+* [python cheatsheet@uwaterloo](http://cscircles.cemc.uwaterloo.ca/cheatsheet/), [python quick reference@poznan](http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html), [python 4 stat. learning](www.datarobot.com/blog/introduction-to-python-for-statistical-learning/)
 
 ##### Python 1-liners
 
