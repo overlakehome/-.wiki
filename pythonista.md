@@ -61,27 +61,7 @@ list(map(capitalize, letters))
 list(map(str.capitalize, ['a', 'b', 'c']))
 ```
 
-##### [Stat. Learning in Python](http://www.datarobot.com/blog/category/stat-learning/) on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html) [Mavericks](http://jeetworks.org/setting-up-a-python-scientific-environment-numpy-scipy-pandas-statsmodels-etc-in-os-x-10-9-mavericks/) - [OLS](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/2.ordinary_least_squares_in_python3.ipynb), [multiple/polynomial regression models](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/3.multiple_regression_in_python3.ipynb)
 
-```bash
-brew install python3
-brew install gfortran # or, brew install gcc
-curl http://python-distribute.org/distribute_setup.py | python3 
-curl http://raw.github.com/pypa/pip/master/contrib/get-pip.py | python3
-
-pip3 install ipython[zmq,qtconsole,notebook,test]
-pip3 install numpy
-pip3 install scipy
-pip3 install pandas
-pip3 install networkx
-pip3 install Cython
-pip3 install patsy
-pip3 install -U rpy2
-pip3 install statsmodels
-git clone http://github.com/statsmodels/statsmodels; cd statsmodels; pip3 install .
-pip3 install scikit-learn
-git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 install .
-```
 
 ##### iPython
 
@@ -138,6 +118,28 @@ def fib():
 s = 'string-with-palindromes-like-abbalabba'
 l = len(s)
 [s[x:y] for x in range(l) for y in range(x,l+1) if p(s[x:y])] 
+```
+
+##### [Stat. Learning in Python](http://www.datarobot.com/blog/category/stat-learning/) on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html) [Mavericks](http://jeetworks.org/setting-up-a-python-scientific-environment-numpy-scipy-pandas-statsmodels-etc-in-os-x-10-9-mavericks/) - [OLS](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/2.ordinary_least_squares_in_python3.ipynb), [multiple/polynomial regression models](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/3.multiple_regression_in_python3.ipynb)
+
+```bash
+brew install python3
+brew install gfortran # or, brew install gcc
+curl http://python-distribute.org/distribute_setup.py | python3 
+curl http://raw.github.com/pypa/pip/master/contrib/get-pip.py | python3
+
+pip3 install ipython[zmq,qtconsole,notebook,test]
+pip3 install numpy
+pip3 install scipy
+pip3 install pandas
+pip3 install networkx
+pip3 install Cython
+pip3 install patsy
+pip3 install -U rpy2
+pip3 install statsmodels
+git clone http://github.com/statsmodels/statsmodels; cd statsmodels; pip3 install .
+pip3 install scikit-learn
+git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 install .
 ```
 
 ##### Python Resources
