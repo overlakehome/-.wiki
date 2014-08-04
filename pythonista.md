@@ -85,7 +85,6 @@ git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 ins
 
 ##### Ref
 
-* http://www.tutorialspoint.com/python/python_dictionary.htm
 * http://hackab.it/2013/05/thinking-functional-programming/ - thinking in FP.
 * http://www.cs.hmc.edu/csforall/FunctionalProgrammingDeux/functionalprogrammingdeux.html
 * http://www.opensourceforu.com/2012/05/functional-programming-and-python/ - python 2.6.
