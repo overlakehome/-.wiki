@@ -86,7 +86,6 @@ git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 ins
 ##### Ref
 
 * http://www.tutorialspoint.com/python/python_dictionary.htm
-* http://chimera.labs.oreilly.com/books/1230000000393/ch01.html
 * http://interactivepython.org/runestone/static/thinkcspy/toc.html
 * http://stephensugden.com/crash_into_python/
 * http://anandology.com/python-practice-book/functional-programming.html
