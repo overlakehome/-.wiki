@@ -83,12 +83,6 @@ pip3 install scikit-learn
 git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 install .
 ```
 
-##### Ref
-
-* http://hackab.it/2013/05/thinking-functional-programming/ - thinking in FP.
-* http://www.cs.hmc.edu/csforall/FunctionalProgrammingDeux/functionalprogrammingdeux.html
-* http://www.opensourceforu.com/2012/05/functional-programming-and-python/ - python 2.6.
-
 ##### iPython
 
 * http://cloud.sagemath.com
