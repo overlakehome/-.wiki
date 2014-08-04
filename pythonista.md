@@ -1,4 +1,4 @@
-##### Python Resources
+##### Python Cheats
 
 * http://cscircles.cemc.uwaterloo.ca/visualize vs. http://pythontutor.com/visualize.html
 * [python cheatsheet@uwaterloo](http://cscircles.cemc.uwaterloo.ca/cheatsheet/), [python quick reference@poznan](http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html), [python 4 stat. learning](http://www.datarobot.com/blog/introduction-to-python-for-statistical-learning/), [python 101](http://nbviewer.ipython.org/urls/bitbucket.org/hrojas/learn-pandas/raw/master/lessons/Python_101.ipynb), [python cookbook](chimera.labs.oreilly.com/books/1230000000393/ch01.html), [cs in python](http://interactivepython.org/runestone/static/thinkcspy/toc.html), [FP in python](http://www.cs.hmc.edu/csforall/FunctionalProgramming/functionalprogramming.html).
