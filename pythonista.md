@@ -58,15 +58,6 @@ list(map(capitalize, letters))
 list(map(str.capitalize, ['a', 'b', 'c']))
 ```
 
-
-
-##### iPython
-
-* http://cloud.sagemath.com
-* http://nbviewer.ipython.org/github/henry4j/-/blob/master/pythonista/kaggle.ipynb
-
-##### Cheat Sheet
-
 ##### Python Tricks http://en.literateprograms.org/Fibonacci_numbers_(Python)
 
 ```python
