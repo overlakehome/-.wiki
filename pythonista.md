@@ -1,7 +1,7 @@
 ##### Idiomatic Python
 
 * http://cscircles.cemc.uwaterloo.ca/visualize vs. http://pythontutor.com/visualize.html
-* [python cheatsheet@uwaterloo](http://cscircles.cemc.uwaterloo.ca/cheatsheet/), [python quick reference@poznan](http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html), [python 4 stat. learning](http://www.datarobot.com/blog/introduction-to-python-for-statistical-learning/), [python 101](http://nbviewer.ipython.org/urls/bitbucket.org/hrojas/learn-pandas/raw/master/lessons/Python_101.ipynb), [python cookbook](chimera.labs.oreilly.com/books/1230000000393/ch01.html), [CS in python](http://interactivepython.org/runestone/static/thinkcspy/toc.html).
+* [python cheatsheet@uwaterloo](http://cscircles.cemc.uwaterloo.ca/cheatsheet/), [python quick reference@poznan](http://www.cs.put.poznan.pl/csobaniec/software/python/py-qrc.html), [python 4 stat. learning](http://www.datarobot.com/blog/introduction-to-python-for-statistical-learning/), [python 101](http://nbviewer.ipython.org/urls/bitbucket.org/hrojas/learn-pandas/raw/master/lessons/Python_101.ipynb), [python cookbook](chimera.labs.oreilly.com/books/1230000000393/ch01.html), [cs in python](http://interactivepython.org/runestone/static/thinkcspy/toc.html).
 
 ##### Python 1-liners
 
@@ -86,7 +86,6 @@ git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 ins
 ##### Ref
 
 * http://www.tutorialspoint.com/python/python_dictionary.htm
-* http://interactivepython.org/runestone/static/thinkcspy/toc.html
 * http://stephensugden.com/crash_into_python/
 * http://anandology.com/python-practice-book/functional-programming.html
 * http://hackab.it/2013/05/thinking-functional-programming/ - thinking in FP.
