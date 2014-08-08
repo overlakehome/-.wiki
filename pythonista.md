@@ -48,6 +48,7 @@ def read_data(location):
         with open(location) as f:
             return f.read()
 
+sentence = 'Hello, World!'
 ' '.join([word.capitalize() for word in reversed(sentence.split())])
 
 letters = ['a', 'b', 'c']
