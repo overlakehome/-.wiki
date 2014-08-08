@@ -11,6 +11,7 @@ def histogram(l):
     for e in l:
         d[e] = d.get(e, 0) + 1
     return d
+
 d = histogram(l)
 mode1 = max(d, key=d.get)
 mode1 = min(d.items(), key=lambda kv: -kv[1])[0]
