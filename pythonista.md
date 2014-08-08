@@ -4,15 +4,16 @@
 * [data structures](http://docs.python.org/3/tutorial/datastructures.html), [dictionary](http://www.programiz.com/python-programming/dictionary), [deque](https://docs.python.org/3/library/collections.html#deque-objects), [heapq](http://docs.python.org/3/library/heapq.html), [itertools](http://docs.python.org/3/library/itertools.html#itertools-recipes), [functools](http://docs.python.org/3/library/functools.html)
 
 ```python
-l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
-d = dict((e, l.count(e)) for e in l)
 def histogram(l):
     d = {}
     for e in l:
         d[e] = d.get(e, 0) + 1
     return d
 
+l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
 d = histogram(l)
+d = dict((e, l.count(e)) for e in l)
+
 mode1 = max(d, key=d.get)
 mode1 = min(d.items(), key=lambda kv: -kv[1])[0]
 mode5 = heapq.nlargest(5, d, key=d.get) # requires import heapq
