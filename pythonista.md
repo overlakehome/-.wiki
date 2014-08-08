@@ -31,15 +31,15 @@ first_or_none = next((e for e in l if e % 3 == 2), None)
 
 class PriorityQueue:
     def __init__(self):
-        self._queue = []
-        self._id = 0
+        self._q = []
+        self._i = 0
 
     def offer(self, item, priority):
-        heapq.heappush(self._queue, (priority, self._id, item))
-        self._id += 1
+        heapq.heappush(self._q, (priority, self._i, item))
+        self._i += 1
 
     def poll(self):
-        return heapq.heappop(self._queue)[-1]
+        return (None, heapq.heappop(self._q)[-1])[Int(self._q)]
 
 def read_data(location):
     if location.startswith(('http:', 'https:', 'ftp:')):
