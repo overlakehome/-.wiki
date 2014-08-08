@@ -23,10 +23,10 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 {k:d[k] for k in d.keys() - {'z', 'x'}}
 {k:v for k, v in d.items() if k not in ('z', 'x')}
 
-[i + 1 for i in a if i % 3 == 0] # select and map
-[i for i in [i + 1 for i in a] if i % 3 == 0] # map and select
+[i + 1 for i in l if i % 3 == 0] # select and map
+[i for i in [i + 1 for i in l] if i % 3 == 0] # map and select
 
-first_or_none = next((e for e in l if match(e)), None)
+first_or_none = next((e for e in l if e % 3 == 2), None)
 
 class PriorityQueue:
     def __init__(self):
