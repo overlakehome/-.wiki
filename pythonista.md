@@ -31,8 +31,7 @@ first_or_none = next((e for e in l if e % 3 == 2), None)
 
 class PriorityQueue:
     def __init__(self):
-        self._q = []
-        self._i = 0
+        self._q, self._i = [], 0
 
     def offer(self, item, priority):
         heapq.heappush(self._q, (priority, self._i, item))
