@@ -59,7 +59,7 @@ list(map(capitalize, letters))
 list(map(str.capitalize, ['a', 'b', 'c']))
 ```
 
-##### Python Tricks http://en.literateprograms.org/Fibonacci_numbers_(Python)
+###### Python Tricks http://en.literateprograms.org/Fibonacci_numbers_(Python)
 
 ```python
 import urllib.request, urllib.parse, urllib.error
