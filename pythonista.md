@@ -79,9 +79,7 @@ with open("/tmp/io.txt") as io:
 ```python
 # In Ruby, def fib(n, memo={0=>1, 1=>1}) memo[n] ||= fib(n-1, memo) + fib(n-2, memo) if n >= 0 end
 fib = lambda n, memo={0:0, 1:1}: n >= 0 and (memo.get(n) or memo.setdefault(n, fib(n-1, memo) + fib(n-2, memo))) or None
-
 fib = lambda n, memo={0:0, 1:1}: memo.get(n) or memo.setdefault(n, fib(n-1, memo) + fib(n-2, memo)) if n >= 0 else None
-
 fib = lambda n: reduce(lambda r, n: [r[1], r[0] + r[1]], range(n), [0, 1])[0]
 
 @lru_cache(maxsize = None)
