@@ -39,7 +39,7 @@ class PriorityQueue:
         self._i += 1
 
     def poll(self):
-        return (None, heapq.heappop(self._q)[-1])[Int(self._q)]
+        return heapq.heappop(self._q) if q else None
 
 def read_data(location):
     if location.startswith(('http:', 'https:', 'ftp:')):
