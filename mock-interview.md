@@ -1,4 +1,4 @@
-#### Summary of Questions
+##### Summary of Questions
 
 * Level 100: Write a program that returns a sum of two binary string. e.g. returns **1011**b given **110**b, and **101**b.
 * Level 100: Write a program that returns `a` to the power of `p` **efficiently**. e.g. returns **81** given **3** to the power of **4**.
@@ -21,13 +21,13 @@
 * Level 250: Write a program that determines the max amount of money while keeping the overal weight under or equal to 15kg? a classical 0/1 knapsack problem --- estimation: 12 - 18 lines of code.  
 <img src="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Knapsack.svg/250px-Knapsack.svg.png" alt="" width="180" height="170" />
 
-#### Hints
+##### Hints
 
 * building algorithms around data structures such as dictionaries (hashtable, hashmap, treemap) and priority queues (binary heap, Fibonacci heap) leads to both clean structure and good performance --- algorithm design manual.
 
-#### Detailed Description of Questions
+##### Detailed Description of Questions
 
-##### Write a program that returns all the paths of a sum in a binary tree
+###### Write a program that returns all the paths of a sum in a binary tree
 
 ```ruby
 # You are given a binary tree in which each node contains a value.
@@ -44,7 +44,7 @@ def test_find_path_of_sum_in_linear_time
 end
 ```
 
-##### Write a program that tells us if a path is matched by a wildcard pattern.
+###### Write a program that tells us if a path is matched by a wildcard pattern.
 
 ```ruby
 def test_wildcard_match?
