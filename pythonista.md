@@ -29,7 +29,7 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 
 first_or_none = next((e for e in l if e % 3 == 2), None)
 
-class PriorityQueue:
+class PriorityQueue: # requires import heapq
     def __init__(self):
         self._q, self._i = [], 0
 
