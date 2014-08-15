@@ -98,9 +98,9 @@ def fib():
 ```
 
 ```python
-s = 'string-with-palindromes-like-abbalabba'
-l = len(s)
-[s[x:y] for x in range(l) for y in range(x,l+1) if p(s[x:y])] 
+for index, element in enumerate(container):
+    print('{} {}'.format(index, element)
+
 ```
 
 ##### [Stat. Learning in Python](http://www.datarobot.com/blog/category/stat-learning/) on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html) [Mavericks](http://jeetworks.org/setting-up-a-python-scientific-environment-numpy-scipy-pandas-statsmodels-etc-in-os-x-10-9-mavericks/) - [OLS](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/2.ordinary_least_squares_in_python3.ipynb), [multiple/polynomial regression models](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/3.multiple_regression_in_python3.ipynb)
