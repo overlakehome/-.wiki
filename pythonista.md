@@ -10,6 +10,7 @@ class PriorityQueue: # requires import heapq
 
     def offer(self, e):
         heapq.heappush(self._q, (self._key(e), e))
+        return self
 
     def poll(self):
         return heapq.heappop(self._q)[-1] if self._q else None
