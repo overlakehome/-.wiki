@@ -36,12 +36,11 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 first_or_none = next((e for e in l if e % 3 == 2), None)
 
 class PriorityQueue: # requires import heapq
-    def __init__(self, key=None:
-        self._q, self._key, self._i = [], lambda e: e if key is None else key, 0
+    def __init__(self, key=None):
+        self._q, self._key = [], lambda e: e if key is None else key
 
     def offer(self, e):
-        heapq.heappush(self._q, (self._key(e), self._i, e))
-        self._i += 1
+        heapq.heappush(self._q, (self._key(e), e))
 
     def poll(self):
         return heapq.heappop(self._q)[-1] if self._q else None
