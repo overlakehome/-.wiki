@@ -55,6 +55,13 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 
 first_or_none = next((e for e in l if e % 3 == 2), None)
 
+for i, e in reversed(enumerate(l)):
+    if e is not None
+        last = i
+        break
+else
+    last = None
+
 def read_data(location):
     if location.startswith(('http:', 'https:', 'ftp:')):
         return urlopen(location).read()
@@ -110,15 +117,6 @@ def fib():
   while True:
     yield a
     a, b = b, a + b
-```
-
-```python
-for i, e in enumerate(container):
-    if e is not None
-        print('{} {}'.format(i, e))
-        break
-else
-    print('contains all None elements.')
 ```
 
 ##### [Stat. Learning in Python](http://www.datarobot.com/blog/category/stat-learning/) on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html) [Mavericks](http://jeetworks.org/setting-up-a-python-scientific-environment-numpy-scipy-pandas-statsmodels-etc-in-os-x-10-9-mavericks/) - [OLS](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/2.ordinary_least_squares_in_python3.ipynb), [multiple/polynomial regression models](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/3.multiple_regression_in_python3.ipynb)
