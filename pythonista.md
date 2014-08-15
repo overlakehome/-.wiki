@@ -4,10 +4,21 @@
 * [data structures](http://docs.python.org/3/tutorial/datastructures.html), [dictionary](http://www.programiz.com/python-programming/dictionary), [deque](https://docs.python.org/3/library/collections.html#deque-objects), [heapq](http://docs.python.org/3/library/heapq.html), [itertools](http://docs.python.org/3/library/itertools.html#itertools-recipes), [functools](http://docs.python.org/3/library/functools.html), [FP in python](http://www.cs.hmc.edu/csforall/FunctionalProgramming/functionalprogramming.html).
 
 ```python
-deq = deque(maxlen=3)
-for e in (1, 2, 3, 4):
-    deq.append(e)
-deq.appendleft(5)
+class PriorityQueue: # requires import heapq
+    def __init__(self, key=None):
+        self._q, self._key = [], key
+
+    def offer(self, e):
+        heapq.heappush(self._q, (e if self._key is None else self._key(e), e))
+
+    def poll(self):
+        return heapq.heappop(self._q)[-1] if self._q else None
+
+deq = deque(maxlen=4)
+for i, e in enumerate(reversed(range(10))):
+    deq.append((i, e))
+deq.appendleft((10, -1))
+deq.pop()
 deq.popleft()
 
 def dedupe(iterable, key=None):
@@ -42,16 +53,6 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 [i for i in [i + 1 for i in l] if i % 3 == 0] # map and select
 
 first_or_none = next((e for e in l if e % 3 == 2), None)
-
-class PriorityQueue: # requires import heapq
-    def __init__(self, key=None):
-        self._q, self._key = [], lambda e: e if key is None else key
-
-    def offer(self, e):
-        heapq.heappush(self._q, (self._key(e), e))
-
-    def poll(self):
-        return heapq.heappop(self._q)[-1] if self._q else None
 
 def read_data(location):
     if location.startswith(('http:', 'https:', 'ftp:')):
