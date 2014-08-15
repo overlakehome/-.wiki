@@ -4,6 +4,12 @@
 * [data structures](http://docs.python.org/3/tutorial/datastructures.html), [dictionary](http://www.programiz.com/python-programming/dictionary), [deque](https://docs.python.org/3/library/collections.html#deque-objects), [heapq](http://docs.python.org/3/library/heapq.html), [itertools](http://docs.python.org/3/library/itertools.html#itertools-recipes), [functools](http://docs.python.org/3/library/functools.html), [FP in python](http://www.cs.hmc.edu/csforall/FunctionalProgramming/functionalprogramming.html).
 
 ```python
+deq = deque(maxlen=3)
+for e in (1, 2, 3, 4):
+    deq.append(e)
+deq.appendleft(5)
+deq.popleft()
+
 def histogram(l):
     d = {}
     for e in l:
