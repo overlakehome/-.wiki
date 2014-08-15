@@ -33,8 +33,8 @@ class PriorityQueue: # requires import heapq
     def __init__(self):
         self._q, self._i = [], 0
 
-    def offer(self, item, priority=None):
-        heapq.heappush(self._q, (item if priority is None else priority, self._i, item))
+    def offer(self, e, priority=None):
+        heapq.heappush(self._q, (e if priority is None else priority, self._i, e))
         self._i += 1
 
     def poll(self):
