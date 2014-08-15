@@ -6,10 +6,10 @@
 ```python
 class PriorityQueue: # requires import heapq
     def __init__(self, key=None):
-        self._q, self._key = [], key
+        self._q, self._key = [], lambda e: e if key is None else key
 
     def offer(self, e):
-        heapq.heappush(self._q, (e if self._key is None else self._key(e), e))
+        heapq.heappush(self._q, (self._key(e), e))
 
     def poll(self):
         return heapq.heappop(self._q)[-1] if self._q else None
