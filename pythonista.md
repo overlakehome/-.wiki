@@ -10,6 +10,14 @@ for e in (1, 2, 3, 4):
 deq.appendleft(5)
 deq.popleft()
 
+def dedupe(iterable, key=None):
+    seen = set()
+    for e in iterable:
+        v = e if key is None else key(e)
+        if e not in seen:
+            yield e
+        seen.add(v)
+
 def histogram(l):
     d = {}
     for e in l:
