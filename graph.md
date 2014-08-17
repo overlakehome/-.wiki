@@ -44,3 +44,62 @@ class BNode
   end
 end
 ```
+
+```ruby
+class Graph
+  def self.has_cycle?(edges, directed)
+    edges.each_index.any? do |v|
+      entered = []
+      exited = []
+      tree_edges = [] # keyed by children; also called parents map.
+      back_edges = [] # keyed by ancestors, or the other end-point.
+      enter = lambda { |v| entered[v] = true if not entered[v] }
+      exit = lambda { |v| exited[v] = true }
+      cross = lambda do |e, x|
+        if not entered[e.y]
+          tree_edges[e.y] = x 
+        elsif (!directed && tree_edges[x] != e.y) || (directed && !exited[x])
+          (back_edges[e.y] ||= []) << x # x = 1, e.y = 0
+        end
+      end
+      Graph.DFS(v, edges, enter, nil, cross)
+      !back_edges.empty?
+    end
+  end
+
+  def self.DFS(v, edges, enter_v_iff = nil, exit_v = nil, cross_e = nil)
+    if enter_v_iff.nil? || enter_v_iff.call(v)
+      (edges[v] or []).each do |e|
+        cross_e and cross_e.call(e, v)
+        DFS(e.y, edges, enter_v_iff, exit_v, cross_e)
+      end
+      exit_v and exit_v.call(v) 
+    end
+  end
+
+  def self.BFS(v, edges, enter_v_iff = nil, exit_v = nil, cross_e = nil)
+    q = []
+    q.push(v) # offer
+    until q.empty?
+      v = q.shift # poll
+      if enter_v_iff.nil? || enter_v_iff.call(v)
+        (edges[v] or []).each do |e|
+          cross_e and cross_e.call(e, v)
+          q.push(e.y)
+        end
+        exit_v and exit_v.call(v)
+      end
+    end
+  end
+end
+
+class Edge
+  attr_accessor :y, :weight
+
+  def initialize(y, weight = 1)
+    @y = y; @weight = weight
+  end
+
+  def to_s() y end
+end
+```
