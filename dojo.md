@@ -49,7 +49,7 @@
 4.6 Design an algorithm to find the next node (i.e., in-order successor) of a given node in a binary search tree. You may assume that each node has a link to its parents. [rb](http://ideone.com/cwCNaF)  
 4.7 Design an algorithm to find the first common ancestor of the nodes in a binary tree. Avoid storing additional nodes in a data structure. Note: this is not necessarily a binary search tree. [rb](http://ideone.com/MBrgSv)  
 4.8 You have two very large binary trees: T1 with millions of nodes, and T2 with hundreds of nodes. Design an algorithm to decide if T2 is a subtree of T1. A tree T2 is a subtree of T1 if there exists a node in T1 such that the subtree of n is identical to T2. i.e., if you cut off the tree at node n, the two trees would be identical. [rb](http://ideone.com/vK7T6a)  
-4.9 Given a binary tree in which each node contains a value. Design an algorithm to print all paths which sum to a given value. Note that a path can start or end anywhere in the tree. [hylee](http://ideone.com/tHrNC0)  
+4.9 Given a binary tree in which each node contains a value. Design an algorithm to print all paths which sum to a given value. Note that a path can start or end anywhere in the tree. [rb](http://ideone.com/tHrNC0)  
 
 ##### 5. Bit Operations
 
