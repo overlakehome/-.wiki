@@ -6,7 +6,8 @@
 ```python
 class PriorityQueue: # requires import heapq
     def __init__(self, key=None):
-        self._q, self._key = [], (lambda e: e) if key is None else key
+        self._q = []
+        self._key = (lambda e: e) if key is None else key
 
     def offer(self, e):
         heapq.heappush(self._q, (self._key(e), e))
