@@ -38,9 +38,9 @@ def histogram(l):
         d[e] = d.get(e, 0) + 1
     return d
 
-l = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
-d = histogram(l)
-d = dict((e, l.count(e)) for e in l)
+a = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
+d = histogram(a)
+d = dict((e, a.count(e)) for e in a)
 
 mode1 = max(d, key=d.get)
 mode1 = min(d.items(), key=lambda kv: -kv[1])[0]
@@ -52,12 +52,12 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator i
 {k:d[k] for k in d.keys() - {'z', 'x'}}
 {k:v for k, v in d.items() if k not in ('z', 'x')}
 
-[i + 1 for i in l if i % 3 == 0] # select and map
-[i for i in [i + 1 for i in l] if i % 3 == 0] # map and select
+[i + 1 for i in a if i % 3 == 0] # select and map
+[i for i in [i + 1 for i in a] if i % 3 == 0] # map and select
 
-first_or_none = next((e for e in l if e % 3 == 2), None)
+first_or_none = next((e for e in a if e % 3 == 2), None)
 
-for i, e in reversed(enumerate(l)):
+for i, e in reversed(enumerate(a)):
     if e is not None
         last = i
         break
