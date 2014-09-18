@@ -60,10 +60,10 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True)
 first_or_none = next((e for e in a if e % 3 == 2), None)
 
 for i, e in reversed(enumerate(a)):
-    if e is not None
+    if e is not None:
         last = i
         break
-else
+else:
     last = None
 
 def read_data(location):
