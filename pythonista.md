@@ -42,6 +42,7 @@ a = (4, 2, 5, 9, 9, 8, 8, 7, 7, 9)
 d = histogram(a)
 d = dict((e, a.count(e)) for e in a)
 
+import heapq
 mode1 = max(d, key=d.get)
 mode1 = min(d.items(), key=lambda kv: -kv[1])[0]
 mode5 = heapq.nlargest(5, d, key=d.get) # requires import heapq
