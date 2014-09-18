@@ -48,7 +48,8 @@ mode1 = min(d.items(), key=lambda kv: -kv[1])[0]
 mode5 = heapq.nlargest(5, d, key=d.get) # requires import heapq
 mode5 = sorted(d, key=d.get, reverse=True)[:5]
 dict(sorted(d.items(), key=lambda kv: (kv[1], kv[0]))[-5:])
-sorted(d.items(), key=itemgetter(1, 0), reverse=True) # requires from operator import itemgetter
+from operator import itemgetter
+sorted(d.items(), key=itemgetter(1, 0), reverse=True)
 
 {k:d[k] for k in d.keys() - {'z', 'x'}}
 {k:v for k, v in d.items() if k not in ('z', 'x')}
