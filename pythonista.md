@@ -16,6 +16,7 @@ class PriorityQueue: # requires import heapq
     def poll(self):
         return heapq.heappop(self._q)[-1] if self._q else None
 
+from collections import deque
 deq = deque(maxlen=4)
 for i, e in enumerate(reversed(range(10))):
     deq.append((i, e))
