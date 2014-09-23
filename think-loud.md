@@ -1,1 +1,2 @@
-a
+
+**[Chap 1 - 3](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode1-3.ipynb):** escape_spaces(a), compress(s), rotate(g), partition(head, x), move_tower(from, to, spare, n), move_disk(from, to).
