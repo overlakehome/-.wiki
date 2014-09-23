@@ -1,6 +1,6 @@
 ##### Summary of Questions
 
-* Level 100: Write a program that returns a sum of two binary string. e.g. returns **1011**\b given **110**b, and **101**b.
+* Level 100: Write a program that returns a sum of two binary string. e.g. returns **1011**b given **110**b, and **101**b.
 * Level 100: Write a program that returns `a` to the power of `p` **efficiently**. e.g. returns **81** given **3** to the power of **4**.
 * Level 100: Write a program that returns the the k-th smallest number given a list of integers. e.g. returns **7** given k = **4**, and a list **[3, 5, 1, 7, 9]**.
 * Level 100: Write a program that given a string of parenthesis tells if it is balanced or not (return true or false) -- this program runs in O(1) space.
