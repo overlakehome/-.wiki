@@ -2,7 +2,6 @@
 * [cramming interview](https://github.com/henry4j/-/blob/master/man/crammer.md)
 * [algorithm problems](https://github.com/henry4j/-/blob/master/man/problems.md)
 * [algorithm questions](https://github.com/henry4j/-/blob/master/man/questions.md)
-* [java concurrency](https://github.com/henry4j/-/blob/master/man/fiber.md) - [cheat](http://github.com/henry4j/-/blob/master/algorist/beans/src/com/henry4j/Fiber.java)
 * [java 8](http://github.com/henry4j/-/blob/master/algorist/beans/src/com/henry4j/Beans.java)
 
 ***
