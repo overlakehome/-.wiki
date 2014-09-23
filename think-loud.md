@@ -4,7 +4,7 @@
 
 **[Chap 9 - 11. Recursion/DP, Sort/Search](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode9-11.ipynb)**: magic_index, index_in_cycle, find_rng, subsets(a, i=0), permutate(a, k=None, i=0), combine_parens(o, c), flood_fill(g, r, c, new), anagram-sort, queens in peace, search in matrix, tower of people, make_amount(k, denominations), make_changes(k, denominations).
 
-**[Chap 17 - 18. Hard Problems](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode17-18.ipynb)**: trailing_zeros(n), count_twos(n), unordered(a), maxsum_submatrix, query strings, median bag, longest compound words, largest word rectangles, quickfind_k, min_word_window(positions), knuth_shuffle(a), reservoir_samples(iter, k).
+**[Chap 17 - 18. Hard Problems](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode17-18.ipynb)**: trailing_zeros(n), count_twos(n), unordered(a), maxsum_submatrix, **query in suffix_tree/trie**, median bag, longest compound words, largest word rectangles, **quickfind_k**, **min_word_window(positions)**, knuth_shuffle(a), reservoir_samples(iter, k).
 
 **[Extra](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode0.ipynb)**: rabin_karp, color_vertex, permutate_succ, order_matrix_chain_multiplication, edit, three_sum_closest, max_area_in_histogram, three_sum, max_profit, 1-side-bsearch, longest_palindromic_subsequence, LRU Cache, Circular Buffer.
 
