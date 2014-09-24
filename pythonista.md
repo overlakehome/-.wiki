@@ -32,9 +32,9 @@ def dedupe(iterable, key=None):
             yield e
         seen.add(v)
 
-def histogram(l):
+def histogram(a):
     d = {}
-    for e in l:
+    for e in a:
         d[e] = d.get(e, 0) + 1
     return d
 
@@ -48,8 +48,6 @@ mode1 = min(d.items(), key=lambda kv: -kv[1])[0]
 mode5 = heapq.nlargest(5, d, key=d.get) # requires import heapq
 mode5 = sorted(d, key=d.get, reverse=True)[:5]
 dict(sorted(d.items(), key=lambda kv: (kv[1], kv[0]))[-5:])
-from operator import itemgetter
-sorted(d.items(), key=itemgetter(1, 0), reverse=True)
 
 {k:d[k] for k in d.keys() - {'z', 'x'}}
 {k:v for k, v in d.items() if k not in ('z', 'x')}
@@ -59,7 +57,8 @@ sorted(d.items(), key=itemgetter(1, 0), reverse=True)
 
 first_or_none = next((e for e in a if e % 3 == 2), None)
 
-for i, e in reversed(list(enumerate(a))):
+a = [1, 2, 3, None]
+for i, e in zip(range(len(a)-1, -1), reversed(a)):
     if e is not None:
         last = i
         break
