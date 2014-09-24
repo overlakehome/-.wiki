@@ -57,8 +57,8 @@ dict(sorted(d.items(), key=lambda kv: (kv[1], kv[0]))[-5:])
 
 first_or_none = next((e for e in a if e % 3 == 2), None)
 
-a = [1, 2, 3, None]
-for i, e in zip(range(len(a)-1, -1), reversed(a)):
+a = [None, 1, 2, 3]
+for i, e in zip(range(len(a)-1, -1, -1), reversed(a)):
     if e is not None:
         last = i
         break
