@@ -1,4 +1,4 @@
-**[Chap 1 - 3. Array/List, Stack/Queue](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode1-3.ipynb):** escape_spaces(a), compress(s), rotate(g), last(k), partition(head, x), move_tower(from, to, spare, n), Q_in_2_stacks, sort_in_stack.  
+**[Chap 1 - 3. Array/List, Stack/Queue](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode1-3.ipynb)**: escape_spaces(a), compress(s), rotate(g), last(k), partition(head, x), move_tower(from, to, spare, n), Q_in_2_stacks, sort_in_stack..  
 
 **[Chap 4 - 7. Tree/Graph, Math/Prob.](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode4-7.ipynb)**: **is_balanced2**, **is_ordered3**, and **lowest_common_ancestor2** were designed to return a tuple of (balanced, height), (ordered, min, max), and (count, ancestor) in DFS; **in-order process(self)** moves to the greater after the lesser; a line has attrs. **slope** (y/x) and **y-intersect** (y0 - x0 * slope); int_of_prime_factors.
 
