@@ -20,7 +20,7 @@ class PriorityQueue: # requires import heapq
 def n_grams(a, n):
     z = (islice(a, i, None) for i in range(n))
     return zip(*z)
-bi_grams = tuple(n_grams([1, 2, 3, 4], 2))
+bigrams = tuple(n_grams((1, 2, 3, 4), 2))
 
 from collections import deque
 deq = deque(maxlen=4)
