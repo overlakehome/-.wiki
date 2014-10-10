@@ -17,6 +17,11 @@ class PriorityQueue: # requires import heapq
     def poll(self):
         return heapq.heappop(self._q)[-1] if self._q else None
 
+def n_grams(a, n):
+    z = (islice(a, i, None) for i in range(n))
+    return zip(*z)
+bi_grams = tuple(n_grams([1, 2, 3, 4], 2))
+
 from collections import deque
 deq = deque(maxlen=4)
 for i, e in enumerate(reversed(range(10))):
