@@ -11,3 +11,4 @@
 * quickfind_k
 * min_word_window
 * knuth_shuffle(a), reservoir_samples(iter, k), weighted_choice(weights)
+* [moderate to hard problems](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/episode17-18.ipynb)
