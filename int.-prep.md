@@ -6,3 +6,7 @@
 * combine_parens
 * flood_fill(g, r, c, new)
 * queens_in_peaces
+* query in suffix tree
+* quickfind_k
+* min_word_window
+* knuth_shuffle(a), reservoir_samples(iter, k), weighted_choice(weights)
