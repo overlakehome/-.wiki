@@ -130,6 +130,8 @@ def fib():
 
 ##### [Stat. Learning in Python](http://www.datarobot.com/blog/category/stat-learning/) on [OSX](http://fnl.es/installing-a-full-stack-python-data-analysis-environment-on-osx.html) [Mavericks](http://jeetworks.org/setting-up-a-python-scientific-environment-numpy-scipy-pandas-statsmodels-etc-in-os-x-10-9-mavericks/) - [OLS](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/2.ordinary_least_squares_in_python3.ipynb), [multiple/polynomial regression models](http://nbviewer.ipython.org/github/henry4j/-/blob/master/man/3.multiple_regression_in_python3.ipynb)
 
+##### How to install iPython on Mac OSX
+
 ```bash
 brew install python3
 brew install gfortran # or, brew install gcc
@@ -148,6 +150,19 @@ pip3 install statsmodels
 git clone http://github.com/statsmodels/statsmodels; cd statsmodels; pip3 install .
 pip3 install scikit-learn
 git clone http://github.com/scikit-learn/scikit-learn; cd scikit-learn; pip3 install .
+```
+
+##### How to install iPython on Android
+
+```
+apt-get update -y
+apt-get upgrade -y
+apt-get install gfortran -y
+apt-get install python -y
+apt-get install python-pip -y
+apt-get install python-dev -y
+pip install functools32
+pip install ipython[zmq,notebook] --upgrade
 ```
 
 ##### Python Resources
