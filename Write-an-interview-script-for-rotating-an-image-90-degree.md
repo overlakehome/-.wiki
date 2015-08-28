@@ -50,5 +50,6 @@ Here are positive cases:
         3 4   it should return 4 2
 ```
 * 1 x 1, 2x2, 3x3, 4x4, 5x5
-What do you think?
+
+What do you think?  
 Y: You nailed this problem. Do you have any questions about this job or our company?
