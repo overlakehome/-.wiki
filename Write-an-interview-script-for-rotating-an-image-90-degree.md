@@ -2,12 +2,14 @@ Y: How would you write a program that rotating an image 90 degree?
 X: Let me clarify functionality (or, let me know make sure I understand the problem.)
 Y: Sure
 X: Here is example input and output. Given matrix A, output is matrix B
+```
  1  2  3  4  5      21 16 11  6  1 
  6  7  8  9 10      22 17 12  7  2
 11 12 13 14 15   -> 23 18 13  8  3 
 16 17 18 19 20      24 19 14  9  4
 21 22 23 24 25      25 20 15 10  5
        A                  B
+```
 Y: Yes, you should.
 X: Do you have any time and space (or performance/scalability) requirements? e.g. Can I use a list?
 Y: Yes, you can.
@@ -41,8 +43,10 @@ Here are negative cases:
 Here are positive cases:
 * Given "" (empty string)
 * Given "1", it should return "1"
+```
 * Given 1 2                    3 1
         3 4   it should return 4 2
+```
 * 1 x 1, 2x2, 3x3, 4x4, 5x5
 What do you think?
 Y: You nailed this problem. Do you have any questions about this job or our company?
