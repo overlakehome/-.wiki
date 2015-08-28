@@ -25,8 +25,9 @@ for v in d.items:
 else:  # else case for "for" loop.
   return True
 ```
-Y: What is the time and space complexity of your algorithm/solution?
-X: It runs in O(n) time and O(n) space.
+
+Y: What is the time and space complexity of your algorithm/solution?  
+X: It runs in O(n) time and O(n) space.  
 Y: How would you design test cases?  
 X: I would think of positive and negative test cases.  
 Here are negative cases:  
