@@ -30,7 +30,8 @@ Y: What is the time and space complexity of your algorithm/solution?
 X: It runs in O(n) time and O(n) space.  
 
 Y: What if you can't use an addition memory? Can you do it in O(1) space?  
-X: I'm afraid that we need a nested loop which runs in O(n<sup>2</sup>) time. What do you think.  
+X: I'm afraid that we need a nested loop which runs in O(n<sup>2</sup>) time.  
+   (also called, n-squared, or quadratic time). What do you think?  
 Y: That sounds reasonable.  
 X: Here is an idea.  
 
