@@ -28,6 +28,22 @@ else:  # else case for "for" loop.
 
 Y: What is the time and space complexity of your algorithm/solution?  
 X: It runs in O(n) time and O(n) space.  
+
+Y: What if you can't use an addition memory? Can you do it in O(1) space?  
+X: I'm afraid that we need a nested loop which runs in O(n**2) time. What do you think.
+Y: That sounds reasonable.
+X: Here is an idea.
+
+```python
+n = len(s)
+for i, e in enumerate(s):
+  for j in range(i+1, n):
+    if s[i] == s[j]:
+      return False
+else:  # else for the outer-most `for` loop.
+  return True
+```
+
 Y: How would you design test cases?  
 X: I would think of positive and negative test cases.  
 Here are negative cases:  
