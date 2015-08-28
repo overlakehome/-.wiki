@@ -16,11 +16,10 @@ Y: Yes, you should.
 X: Do you have any time and space (or performance/scalability) requirements? e.g. Can I use a list?  
 Y: Yes, you can.  
 X: Here is an idea. Let me know what you think.  
-I would divide by strip like {1,2,3,4}{5,10,15,20}{22,23,24,25}{16,11,16,21}.  
-I will use 2 loops and range for outer loop will be n/2 times.  
-In inner loop of scanning the the strip, the elements will be moving 90 degree.  
-To move elements, I will define a list to save the top strip. Elements in Top strip are assigned to Save list
-and then elements in left strip are assigned to Top, Bottom to Left, Right to Bottom, Save to Right.  
+I would divide by strip like {1,2,3,4}{5,10,15,20}{22,23,24,25}{16,11,16,21} as layer.   
+I can rotate it in a nested loop. At the outer loop, I will iterate over a layer. At the inner loop, I will iterate over 4 stripes ( top, right, bottom, left) 
+Before moving stripes, I will define "Save" list and "top" will be moved to "save"  
+left strip moves to Top, Bottom to Left, Right to Bottom, Save to Right.  
   
 Once loops are completed, the list will be returned. What do you think?  
 Y: Sounds reasonable.  
