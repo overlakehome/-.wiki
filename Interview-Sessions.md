@@ -12,8 +12,7 @@ Y: Sounds reasonable.
 X: Can I implement it?  
 
 ```python
-if s is None:
-  raise "Invalid Input"
+# validate input args, e.g., None or "" empty strings.
 
 d = {}
 for e in s:
