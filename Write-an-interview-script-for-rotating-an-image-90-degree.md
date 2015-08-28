@@ -23,6 +23,7 @@ What do you think?
 Y: Sounds reasonable.
 X: Can I implement it?
 
+```python
 def rotate90(m):
 n = len(m)
 for i in n/2 : 
@@ -32,7 +33,7 @@ for i in n/2 :
   m[n-1-j][i] = m[n-1-j][n-1-i]
   m[n-1-j][n-1-i] = m[j][n-1-i]
   m[j][n-1-i] = save
-
+```
 Y: How would you design test cases?
 X: I would think if positive and negative test cases.
 Here are negative cases:
