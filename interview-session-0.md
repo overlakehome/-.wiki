@@ -27,7 +27,7 @@ else:  # else case for "for" loop.
 ```
 
 Y: What is the time and space complexity of your algorithm/solution?  
-X: It runs in O(n) time and O(n) space.  
+X: It's a linear time & space algorithm. It runs in O(n) time and O(n) space.  
 
 Y: What if you can't use an addition memory? Can you do it in O(1) space?  
 X: I'm afraid that we need a nested loop which runs in O(n<sup>2</sup>) time.  
