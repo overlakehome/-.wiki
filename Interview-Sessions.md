@@ -12,8 +12,7 @@ Y: Sounds reasonable.
 X: Can I implement it?  
 
 ```python
-# validate input args, e.g., None or "" empty strings.
-
+# I'd validate input args, e.g., None or "" empty strings.
 d = {}
 for e in s:
   if e in d:
@@ -26,7 +25,8 @@ for v in d.items:
 else:  # else case for "for" loop.
   return True
 ```
-
+Y: What is the time and space complexity of your algorithm/solution?
+X: It runs in O(n) time and O(n) space.
 Y: How would you design test cases?  
 X: I would think of positive and negative test cases.  
 Here are negative cases:  
