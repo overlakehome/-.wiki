@@ -1,7 +1,8 @@
-Y: How would you write a program that rotating an image 90 degree?
-X: Let me clarify functionality (or, let me know make sure I understand the problem.)
-Y: Sure
-X: Here is example input and output. Given matrix A, output is matrix B
+Y: How would you write a program that rotating an image 90 degree?  
+X: Let me clarify functionality (or, let me know make sure I understand the problem.)  
+Y: Sure  
+X: Here is example input and output. Given matrix A, output is matrix B  
+
 ```
  1  2  3  4  5      21 16 11  6  1 
  6  7  8  9 10      22 17 12  7  2
@@ -10,6 +11,7 @@ X: Here is example input and output. Given matrix A, output is matrix B
 21 22 23 24 25      25 20 15 10  5
        A                  B
 ```
+
 Y: Yes, you should.
 X: Do you have any time and space (or performance/scalability) requirements? e.g. Can I use a list?
 Y: Yes, you can.
